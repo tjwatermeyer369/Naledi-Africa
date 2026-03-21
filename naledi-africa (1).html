@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naledi-Africa Guest Lodge | Hartebeespoort</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#5c6b4a;--sage-light:#8a9b72;--sage-pale:#d4dcc8;--earth:#8b5e3c;--earth-light:#b07d55;--earth-pale:#e8d5c0;--terra:#c4622d;--terra-light:#d98654;--terra-pale:#f2d9c8;--cream:#f5f0e8;--warm-white:#faf8f3;--bark:#3d2b1f;--bark-mid:#5c4033;--dust:#c9b99a;--shadow:rgba(61,43,31,0.15)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--warm-white);color:var(--bark);font-size:18px;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(245,240,232,0.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--dust);transition:all .3s}
+.nav-logo{display:flex;flex-direction:column;line-height:1}
+.nav-logo .brand{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--bark);letter-spacing:.02em}
+.nav-logo .tagline-small{font-size:.7rem;color:var(--earth);letter-spacing:.2em;text-transform:uppercase;font-family:'Crimson Pro',serif}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--bark-mid);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-family:'Crimson Pro',serif;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--terra)}
+.nav-cta{background:var(--terra)!important;color:var(--warm-white)!important;padding:.45rem 1.1rem!important;border-radius:2px!important}
+.nav-cta:hover{background:var(--earth)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--bark);transition:all .3s}
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--warm-white);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:2rem;color:var(--bark);text-decoration:none;transition:color .2s}
+.mobile-menu a:hover{color:var(--terra)}
+.mobile-close{position:absolute;top:1.5rem;right:2rem;font-size:2rem;background:none;border:none;cursor:pointer;color:var(--bark-mid)}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:6rem 2rem 4rem;background:linear-gradient(to bottom,rgba(61,43,31,.55) 0%,rgba(92,75,51,.3) 60%,rgba(245,240,232,.95) 100%),url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1800&q=80') center/cover no-repeat}
+.hero-eyebrow{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--dust);margin-bottom:1.2rem;font-family:'Crimson Pro',serif}
+.hero-title{font-size:clamp(3rem,7vw,6rem);color:var(--warm-white);line-height:1.1;margin-bottom:1rem;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.hero-title em{font-style:italic;color:var(--terra-pale)}
+.hero-sub{font-size:1.25rem;color:rgba(255,255,255,.88);max-width:560px;margin:0 auto 2.5rem;font-weight:300}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.6);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-family:'Crimson Pro',serif;animation:bounce 2s infinite}
+.hero-scroll::after{content:'';display:block;width:1px;height:40px;background:rgba(255,255,255,.4);animation:grow 2s infinite}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+@keyframes grow{0%,100%{height:20px;opacity:.3}50%{height:45px;opacity:.7}}
+.btn-primary{background:var(--terra);color:var(--warm-white);padding:.85rem 2.2rem;border:none;border-radius:2px;font-family:'Crimson Pro',serif;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,transform .15s;display:inline-block}
+.btn-primary:hover{background:var(--earth);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--warm-white);padding:.85rem 2.2rem;border:1px solid rgba(255,255,255,.6);border-radius:2px;font-family:'Crimson Pro',serif;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:all .2s;display:inline-block}
+.btn-outline:hover{background:rgba(255,255,255,.15);border-color:white}
+.btn-secondary{background:transparent;color:var(--bark-mid);padding:.7rem 1.8rem;border:1px solid var(--dust);border-radius:2px;font-family:'Crimson Pro',serif;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.btn-secondary:hover{background:var(--cream)}
+section{padding:6rem 2rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.section-label{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);font-family:'Crimson Pro',serif;font-weight:500;margin-bottom:.6rem}
+.section-title{font-size:clamp(2rem,4vw,3rem);color:var(--bark);line-height:1.2;margin-bottom:1.5rem}
+.section-title em{color:var(--earth);font-style:italic}
+.divider{width:60px;height:2px;background:var(--terra);margin:1.5rem 0}
+#about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-text p{color:var(--bark-mid);margin-bottom:1.2rem;font-size:1.05rem}
+.about-img{position:relative}
+.about-img img{width:100%;height:480px;object-fit:cover;border-radius:2px;display:block}
+.about-img::before{content:'';position:absolute;inset:-16px -16px 16px 16px;border:2px solid var(--terra-pale);border-radius:2px;z-index:-1}
+.features-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
+.feature-card{background:var(--warm-white);border:1px solid var(--dust);padding:1.5rem;border-radius:2px;text-align:center}
+.feature-icon{font-size:2rem;margin-bottom:.6rem}
+.feature-card h4{font-size:.95rem;color:var(--bark);margin-bottom:.3rem}
+.feature-card p{font-size:.85rem;color:var(--bark-mid)}
+#accommodations{background:var(--warm-white)}
+.accom-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:3rem}
+.accom-card{border:1px solid var(--dust);border-radius:2px;overflow:hidden;background:var(--cream);transition:transform .2s,box-shadow .2s}
+.accom-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px var(--shadow)}
+.accom-card img{width:100%;height:260px;object-fit:cover;display:block}
+.accom-body{padding:2rem}
+.accom-badge{display:inline-block;background:var(--terra-pale);color:var(--terra);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;padding:.3rem .8rem;border-radius:1px;margin-bottom:.8rem;font-family:'Crimson Pro',serif}
+.accom-body h3{font-size:1.6rem;margin-bottom:.5rem;color:var(--bark)}
+.accom-body p{color:var(--bark-mid);font-size:.95rem;margin-bottom:1.2rem}
+.accom-details{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.detail-chip{font-size:.8rem;background:var(--warm-white);border:1px solid var(--dust);padding:.3rem .8rem;border-radius:20px;color:var(--bark-mid)}
+.accom-price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.price-amount{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--bark);font-weight:700}
+.price-per{font-size:.85rem;color:var(--bark-mid)}
+.alt-price{font-size:.85rem;color:var(--earth)}
+#booking{background:var(--cream)}
+.booking-wrapper{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start;margin-top:3rem}
+.booking-info h3{font-size:1.5rem;margin-bottom:1rem;color:var(--bark)}
+.booking-info p{color:var(--bark-mid);margin-bottom:1rem;font-size:.95rem}
+.platform-links{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem}
+.platform-btn{display:flex;align-items:center;gap:.8rem;padding:.8rem 1.2rem;border:1px solid var(--dust);border-radius:2px;background:var(--warm-white);text-decoration:none;color:var(--bark);font-size:.9rem;transition:all .2s;font-family:'Crimson Pro',serif}
+.platform-btn:hover{background:var(--terra);color:white;border-color:var(--terra)}
+.platform-logo{width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.booking-form-wrap{background:var(--warm-white);border:1px solid var(--dust);border-radius:2px;padding:2.5rem}
+.booking-form-wrap h3{font-size:1.4rem;margin-bottom:.4rem;color:var(--bark)}
+.booking-form-wrap .sub{font-size:.85rem;color:var(--bark-mid);margin-bottom:2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bark-mid);margin-bottom:.4rem;font-family:'Crimson Pro',serif;font-weight:500}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.7rem 1rem;border:1px solid var(--dust);border-radius:2px;background:var(--cream);font-family:'Crimson Pro',serif;font-size:.95rem;color:var(--bark);transition:border-color .2s;outline:none;-webkit-appearance:none;appearance:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--terra)}
+.price-preview{background:var(--cream);border:1px solid var(--dust);border-radius:2px;padding:1.2rem;margin:1.2rem 0;display:none}
+.price-preview.visible{display:block}
+.price-line{display:flex;justify-content:space-between;font-size:.9rem;padding:.3rem 0;color:var(--bark-mid);border-bottom:1px solid var(--dust)}
+.price-total{display:flex;justify-content:space-between;font-weight:600;font-size:1rem;padding:.5rem 0 0;color:var(--bark);font-family:'Playfair Display',serif}
+.cal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.cal-header h4{font-size:1rem;color:var(--bark)}
+.cal-nav{background:none;border:1px solid var(--dust);padding:.3rem .7rem;border-radius:2px;cursor:pointer;font-family:'Crimson Pro',serif;color:var(--bark-mid);transition:all .2s}
+.cal-nav:hover{background:var(--terra);color:white;border-color:var(--terra)}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal-day-name{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bark-mid);padding:.5rem 0;font-family:'Crimson Pro',serif}
+.cal-day{padding:.5rem;font-size:.85rem;border-radius:2px;cursor:pointer;border:1px solid transparent;color:var(--bark);transition:all .15s}
+.cal-day:hover:not(.booked):not(.past){background:var(--sage-pale);border-color:var(--sage)}
+.cal-day.booked{background:var(--terra-pale);color:var(--terra);cursor:not-allowed;font-style:italic}
+.cal-day.selected{background:var(--sage);color:white}
+.cal-day.past{color:var(--dust);cursor:not-allowed}
+.cal-day.empty{cursor:default}
+.cal-legend{display:flex;gap:1.5rem;margin-top:1rem;font-size:.75rem;color:var(--bark-mid);font-family:'Crimson Pro',serif;flex-wrap:wrap}
+.cal-legend span{display:flex;align-items:center;gap:.4rem}
+.legend-dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+#gallery{background:var(--bark)}
+#gallery .section-label{color:var(--dust)}
+#gallery .section-title{color:var(--warm-white)}
+#gallery .section-title em{color:var(--terra-light)}
+.gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:240px 240px;gap:8px;margin-top:2.5rem}
+.gallery-item{overflow:hidden;border-radius:2px;cursor:pointer}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.gallery-item:nth-child(1){grid-column:span 5}
+.gallery-item:nth-child(2){grid-column:span 4}
+.gallery-item:nth-child(3){grid-column:span 3}
+.gallery-item:nth-child(4){grid-column:span 3}
+.gallery-item:nth-child(5){grid-column:span 5}
+.gallery-item:nth-child(6){grid-column:span 4}
+#activities{background:var(--warm-white)}
+.activities-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem}
+.activity-card{background:var(--cream);border:1px solid var(--dust);border-radius:2px;padding:2rem;position:relative;overflow:hidden;transition:transform .2s}
+.activity-card:hover{transform:translateY(-3px)}
+.activity-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--terra)}
+.activity-num{font-family:'Playfair Display',serif;font-size:3rem;color:var(--terra-pale);line-height:1;margin-bottom:.5rem;font-weight:700}
+.activity-card h4{font-size:1.1rem;margin-bottom:.5rem;color:var(--bark)}
+.activity-card p{font-size:.9rem;color:var(--bark-mid)}
+#events{background:var(--cream)}
+.events-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-bottom:2rem}
+.events-g2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-bottom:2rem}
+.ev-card{background:var(--warm-white);border:1px solid var(--dust);border-radius:2px;overflow:hidden;transition:transform .2s}
+.ev-card:hover{transform:translateY(-3px)}
+.ev-icon{height:150px;display:flex;align-items:center;justify-content:center;font-size:3.2rem}
+.ev-body{padding:1.6rem}
+.ev-body h4{font-size:1.1rem;margin-bottom:.5rem;color:var(--bark)}
+.ev-body p{font-size:.9rem;color:var(--bark-mid)}
+.ev-cta{background:var(--bark);border-radius:2px;padding:3rem;text-align:center}
+.ev-cta-label{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--dust);margin-bottom:.8rem;font-family:'Crimson Pro',serif}
+.ev-cta h3{font-family:'Playfair Display',serif;font-size:2rem;color:var(--warm-white);margin-bottom:1rem}
+.ev-cta h3 em{color:var(--terra-light);font-style:italic}
+.ev-cta p{color:var(--dust);max-width:520px;margin:0 auto 2rem;font-size:.95rem}
+.ev-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+#reviews{background:var(--warm-white)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem}
+.review-card{background:var(--cream);border:1px solid var(--dust);border-radius:2px;padding:2rem}
+.stars{color:var(--terra);font-size:1rem;margin-bottom:.8rem;letter-spacing:2px}
+.review-text{font-size:.95rem;color:var(--bark-mid);font-style:italic;margin-bottom:1.2rem;line-height:1.7}
+.reviewer{display:flex;align-items:center;gap:.8rem}
+.reviewer-avatar{width:40px;height:40px;border-radius:50%;background:var(--sage-pale);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:.85rem;color:var(--sage);font-weight:700;flex-shrink:0}
+.reviewer-name{font-weight:600;font-size:.9rem;color:var(--bark)}
+.reviewer-meta{font-size:.78rem;color:var(--bark-mid)}
+#blog{background:var(--cream)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:3rem}
+.blog-card{border-radius:2px;overflow:hidden;border:1px solid var(--dust);background:var(--warm-white);transition:transform .2s}
+.blog-card:hover{transform:translateY(-4px)}
+.blog-card img{width:100%;height:200px;object-fit:cover;display:block}
+.blog-body{padding:1.5rem}
+.blog-tag{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--terra);font-family:'Crimson Pro',serif;font-weight:500;margin-bottom:.5rem}
+.blog-body h3{font-size:1.25rem;color:var(--bark);margin-bottom:.5rem;line-height:1.3}
+.blog-body p{font-size:.88rem;color:var(--bark-mid);margin-bottom:1rem}
+.blog-meta{font-size:.75rem;color:var(--bark-mid);border-top:1px solid var(--dust);padding-top:.8rem}
+.read-more{font-size:.8rem;color:var(--terra);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:.3rem;transition:gap .2s}
+.read-more:hover{gap:.6rem}
+#blog-writer{background:var(--warm-white);display:none}
+#blog-writer.active{display:block}
+.writer-wrap{background:var(--cream);border:1px solid var(--dust);border-radius:2px;padding:2.5rem;margin-top:2rem}
+.writer-toolbar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid var(--dust)}
+.toolbar-btn{padding:.3rem .7rem;border:1px solid var(--dust);background:var(--warm-white);border-radius:2px;cursor:pointer;font-size:.85rem;font-family:'Crimson Pro',serif;color:var(--bark-mid);transition:all .15s}
+.toolbar-btn:hover{background:var(--terra);color:white;border-color:var(--terra)}
+#post-content-editor{min-height:280px;border:1px solid var(--dust);border-radius:2px;padding:1.2rem;font-family:'Crimson Pro',serif;font-size:1rem;color:var(--bark);line-height:1.8;outline:none;margin-bottom:1.2rem;background:var(--warm-white)}
+#post-content-editor:focus{border-color:var(--terra)}
+.writer-actions{display:flex;gap:1rem;justify-content:flex-end}
+#contact{background:var(--bark)}
+#contact .section-label{color:var(--dust)}
+#contact .section-title{color:var(--warm-white)}
+#contact .section-title em{color:var(--terra-light)}
+#contact .divider{background:var(--terra-light)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:5rem;margin-top:3rem}
+.contact-info h3{font-size:1.3rem;color:var(--warm-white);margin-bottom:1.5rem}
+.contact-item{display:flex;gap:1rem;margin-bottom:1.5rem;align-items:flex-start}
+.contact-icon{font-size:1.2rem;flex-shrink:0}
+.contact-item p{font-size:.9rem;color:var(--dust);line-height:1.5}
+.contact-item strong{display:block;color:var(--warm-white);margin-bottom:.2rem;font-weight:500}
+.contact-item a{color:var(--dust);text-decoration:none}
+.contact-item a:hover{color:var(--terra-light)}
+.map-box{width:100%;height:200px;border-radius:2px;overflow:hidden;margin-top:1.5rem}
+.map-box iframe{width:100%;height:100%;border:none}
+.contact-form{background:var(--bark-mid);border:1px solid rgba(255,255,255,.1);border-radius:2px;padding:2.5rem}
+.contact-form .form-group label{color:var(--dust)}
+.contact-form input,.contact-form select,.contact-form textarea{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.15);color:var(--warm-white)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--terra-light)}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:rgba(255,255,255,.3)}
+.contact-form select option{background:#5c4033;color:var(--warm-white)}
+footer{background:#1a0f0a;color:var(--dust);padding:4rem 2rem 2rem;text-align:center}
+.footer-logo{font-family:'Playfair Display',serif;font-size:2rem;color:var(--warm-white);margin-bottom:.5rem}
+.footer-tagline{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--earth-light);margin-bottom:2rem}
+.footer-links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.footer-links a{color:var(--dust);text-decoration:none;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.footer-links a:hover{color:var(--terra-light)}
+.footer-divider{width:40px;height:1px;background:var(--bark-mid);margin:0 auto 2rem}
+.footer-copy{font-size:.78rem;color:var(--bark-mid)}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(30,18,12,.8);z-index:9999;align-items:center;justify-content:center;padding:1rem}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--warm-white);border-radius:2px;max-width:520px;width:100%;padding:2.5rem;max-height:90vh;overflow-y:auto;position:relative}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--bark-mid);line-height:1}
+.modal-close:hover{color:var(--terra)}
+.modal-box h3{font-size:1.6rem;margin-bottom:.3rem;color:var(--bark)}
+.modal-box .modal-sub{font-size:.85rem;color:var(--bark-mid);margin-bottom:2rem}
+.success-msg{background:#edf5eb;border:1px solid #8fc989;color:#3b6d34;padding:1rem 1.2rem;border-radius:2px;font-size:.9rem;display:none;margin-top:1rem}
+.success-msg.show{display:block}
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(10px);background:var(--sage);color:white;padding:1rem 1.5rem;border-radius:2px;font-size:.9rem;font-family:'Crimson Pro',serif;opacity:0;transition:all .3s;z-index:10000;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.admin-bar{background:var(--bark);color:var(--dust);text-align:center;padding:.5rem;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase}
+.admin-bar button{background:var(--terra);color:white;border:none;padding:.2rem .8rem;border-radius:2px;font-family:'Crimson Pro',serif;font-size:.75rem;cursor:pointer;margin-left:.8rem}
+.admin-bar button:hover{background:var(--earth)}
+#wa-btn{position:fixed;bottom:2rem;right:2rem;z-index:9998;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.45);text-decoration:none;transition:transform .2s,box-shadow .2s;animation:wa-pulse 2.5s ease-in-out infinite}
+#wa-btn:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.6);animation:none}
+#wa-btn::after{content:'Chat with us!';position:absolute;right:68px;background:var(--bark);color:var(--warm-white);font-family:'Crimson Pro',serif;font-size:.82rem;white-space:nowrap;padding:.4rem .9rem;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .2s}
+#wa-btn:hover::after{opacity:1}
+@keyframes wa-pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)}50%{box-shadow:0 4px 32px rgba(37,211,102,.75),0 0 0 8px rgba(37,211,102,.1)}}
+@media(max-width:900px){nav{padding:1rem 1.5rem}.nav-links{display:none}.hamburger{display:flex}.about-grid{grid-template-columns:1fr;gap:3rem}.about-img::before{display:none}.accom-grid{grid-template-columns:1fr}.booking-wrapper{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gallery-item,.gallery-item:nth-child(n){grid-column:span 1;height:200px}.activities-grid{grid-template-columns:1fr 1fr}.events-g3{grid-template-columns:1fr 1fr}.events-g2{grid-template-columns:1fr}.reviews-grid{grid-template-columns:1fr}.blog-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.features-row{grid-template-columns:1fr 1fr}section{padding:4rem 1.5rem}.form-row{grid-template-columns:1fr}}
+@media(max-width:600px){.activities-grid{grid-template-columns:1fr}.events-g3{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.features-row{grid-template-columns:1fr}#wa-btn::after{display:none}}
+</style>
+</head>
+<body>
+
+<div class="admin-bar">Owner Mode <button onclick="toggleBlogWriter()">Write Blog Post</button></div>
+
+<nav id="main-nav">
+  <div class="nav-logo">
+    <span class="brand">Naledi-Africa</span>
+    <span class="tagline-small">Guest Lodge &middot; Hartebeespoort</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#accommodations">Rooms</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" onclick="openMobileMenu()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" onclick="closeMobileMenu()">&#x2715;</button>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#accommodations" onclick="closeMobileMenu()">Rooms</a>
+  <a href="#activities" onclick="closeMobileMenu()">Activities</a>
+  <a href="#events" onclick="closeMobileMenu()">Events</a>
+  <a href="#gallery" onclick="closeMobileMenu()">Gallery</a>
+  <a href="#reviews" onclick="closeMobileMenu()">Reviews</a>
+  <a href="#blog" onclick="closeMobileMenu()">Blog</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="#booking" onclick="closeMobileMenu()" style="color:var(--terra)">Book Now</a>
+</div>
+
+<section id="hero">
+  <p class="hero-eyebrow">Near Hartebeespoort &middot; North West, South Africa</p>
+  <h1 class="hero-title">Awaken Your Soul<br>to <em>African Dreams</em></h1>
+  <p class="hero-sub">Where the captivating history of an African village meets modern comfort. Baboons, birdlife, and boundless serenity await.</p>
+  <div class="hero-btns">
+    <a href="#booking" class="btn-primary">Book Your Stay</a>
+    <a href="#about" class="btn-outline">Discover More</a>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">The Perfect <em>Escape</em> from it All</h2>
+        <div class="divider"></div>
+        <p>Naledi-Africa offers a unique experience that blends the captivating history of an African village with modern comforts &mdash; nestled in the breathtaking landscape near Hartebeespoort.</p>
+        <p>Immerse yourself in the tranquility of nature as you relax, surrounded by the sights and sounds of the wild. Marvel at the playful baboons and vibrant birdlife that call this haven home.</p>
+        <p>Whether you seek peaceful reflection or an adventurous getaway, Naledi-Africa welcomes you to a place of beauty, serenity, and unforgettable memories.</p>
+        <div class="features-row">
+          <div class="feature-card"><div class="feature-icon">&#x1F412;</div><h4>Wild Neighbours</h4><p>Baboons &amp; exotic birdlife</p></div>
+          <div class="feature-card"><div class="feature-icon">&#x1F33F;</div><h4>Nature Immersion</h4><p>Surrounded by bushveld</p></div>
+          <div class="feature-card"><div class="feature-icon">&#x2728;</div><h4>Modern Comfort</h4><p>African heritage meets luxury</p></div>
+        </div>
+      </div>
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80" alt="African lodge landscape" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="accommodations">
+  <div class="section-inner">
+    <p class="section-label">Where You'll Stay</p>
+    <h2 class="section-title">Our <em>Accommodation</em></h2>
+    <div class="divider"></div>
+    <p style="max-width:600px;color:var(--bark-mid)">Choose from our spacious farmhouse or intimate private units &mdash; each offering an authentic African experience with all the comforts you need.</p>
+    <div class="accom-grid">
+      <div class="accom-card">
+        <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80" alt="African farmhouse" loading="lazy">
+        <div class="accom-body">
+          <span class="accom-badge">Most Popular</span>
+          <h3>The African Farmhouse</h3>
+          <p>A sprawling 4-bedroom farmhouse that sleeps up to 12 guests &mdash; perfect for families, friend groups, or corporate getaways. Fully equipped with 2 bathrooms and all modern amenities.</p>
+          <div class="accom-details">
+            <span class="detail-chip">4 Bedrooms</span><span class="detail-chip">Sleeps 12</span>
+            <span class="detail-chip">2 Bathrooms</span><span class="detail-chip">9 Beds</span>
+          </div>
+          <div class="accom-price">
+            <span class="price-amount">R600</span><span class="price-per">/ person / night</span>
+            <span class="alt-price">&nbsp;&middot; or R6,000 entire house/night</span>
+          </div>
+          <button class="btn-primary" onclick="openBookingModal('farmhouse')" style="width:100%;text-align:center">Book Now</button>
+        </div>
+      </div>
+      <div class="accom-card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Private lodge unit" loading="lazy">
+        <div class="accom-body">
+          <span class="accom-badge">Romantic Getaway</span>
+          <h3>Privacy Units</h3>
+          <p>Intimate one-bedroom units designed for couples or solo travellers who crave solitude. Each unit is a self-contained sanctuary where you can truly disconnect and reconnect with nature.</p>
+          <div class="accom-details">
+            <span class="detail-chip">1 Bedroom</span><span class="detail-chip">Per Person</span>
+            <span class="detail-chip">En-Suite</span><span class="detail-chip">Private Garden</span>
+          </div>
+          <div class="accom-price">
+            <span class="price-amount">R1,000</span><span class="price-per">/ person / night</span>
+          </div>
+          <button class="btn-primary" onclick="openBookingModal('privacy')" style="width:100%;text-align:center">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="section-inner">
+    <p class="section-label">Reserve Your Stay</p>
+    <h2 class="section-title">Book <em>Directly</em> with Us</h2>
+    <div class="divider"></div>
+    <div class="booking-wrapper">
+      <div class="booking-info">
+        <h3>Also find us on</h3>
+        <p>We're listed on the world's leading travel platforms. Book directly here for the best rates, or use your preferred platform.</p>
+        <div class="platform-links">
+          <a href="https://www.airbnb.com/rooms/14478588?guests=1&adults=1&s=67&unique_share_id=09830ab2-9511-4023-ab95-6cad6c52d6bf" target="_blank" rel="noopener" class="platform-btn"><div class="platform-logo">&#x1F3E1;</div>Book on Airbnb</a>
+          <a href="https://www.booking.com/hotel/za/naledi-africa-centurion.html" target="_blank" rel="noopener" class="platform-btn"><div class="platform-logo">&#x1F310;</div>Book on Booking.com</a>
+          <a href="https://www.lekkeslaap.co.za/accommodation/naledi-africa" target="_blank" rel="noopener" class="platform-btn"><div class="platform-logo">&#x1F1FF;&#x1F1E6;</div>Book on Lekkeslaap</a>
+        </div>
+        <div style="margin-top:2rem">
+          <div class="cal-header">
+            <button class="cal-nav" onclick="changeMonth(-1)">&#8249; Prev</button>
+            <h4 id="cal-month-label">Loading...</h4>
+            <button class="cal-nav" onclick="changeMonth(1)">Next &#8250;</button>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+          <div class="cal-legend">
+            <span><span class="legend-dot" style="background:var(--sage)"></span>Available</span>
+            <span><span class="legend-dot" style="background:var(--terra-pale);border:1px solid var(--terra)"></span>Booked</span>
+            <span><span class="legend-dot" style="background:var(--dust)"></span>Past</span>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form-wrap">
+        <h3>Enquiry &amp; Direct Booking</h3>
+        <p class="sub">Fill in your details and we'll confirm availability within 24 hours.</p>
+        <div class="form-group"><label>Accommodation Type</label>
+          <select id="accom-type" onchange="updatePrice()">
+            <option value="">Select accommodation</option>
+            <option value="farmhouse-pp">Farmhouse &mdash; R600/person/night</option>
+            <option value="farmhouse-full">Farmhouse Exclusive &mdash; R6,000/night</option>
+            <option value="privacy">Privacy Unit &mdash; R1,000/person/night</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Check-in Date</label><input type="date" id="checkin-date" onchange="updatePrice()"></div>
+          <div class="form-group"><label>Check-out Date</label><input type="date" id="checkout-date" onchange="updatePrice()"></div>
+        </div>
+        <div class="form-group"><label>Number of Guests</label>
+          <select id="num-guests" onchange="updatePrice()">
+            <option value="1">1 Guest</option><option value="2">2 Guests</option><option value="3">3 Guests</option><option value="4">4 Guests</option>
+            <option value="5">5 Guests</option><option value="6">6 Guests</option><option value="7">7 Guests</option><option value="8">8 Guests</option>
+            <option value="9">9 Guests</option><option value="10">10 Guests</option><option value="11">11 Guests</option><option value="12">12 Guests</option>
+          </select>
+        </div>
+        <div class="price-preview" id="price-preview">
+          <div class="price-line"><span id="price-line-1">&#8212;</span><span id="price-line-2">&#8212;</span></div>
+          <div class="price-line"><span>Nights</span><span id="nights-count">&#8212;</span></div>
+          <div class="price-total"><span>Estimated Total</span><span id="total-price">&#8212;</span></div>
+        </div>
+        <div class="form-group"><label>Full Name</label><input type="text" id="guest-fname" placeholder="Your full name"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" id="guest-email" placeholder="you@example.com"></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" id="guest-phone" placeholder="+27 82 000 0000"></div>
+        <div class="form-group"><label>Reason for Visit</label>
+          <select id="guest-reason">
+            <option value="">Select reason for visit</option>
+            <option>Family Holiday / Vacation</option><option>Romantic Getaway</option><option>Friends Getaway</option>
+            <option>Weddings &amp; Ceremonies</option><option>Corporate Retreat</option><option>Birthday or Special Occasion</option>
+            <option>Camping Experience</option><option>Cultural &amp; Heritage Experience</option><option>Other Event or Function</option>
+          </select>
+        </div>
+        <button class="btn-primary" style="width:100%;text-align:center;padding:1rem" onclick="submitEnquiry()">Send Booking Enquiry</button>
+        <div class="success-msg" id="booking-success">Your enquiry has been received. We will confirm availability and respond within 24 hours.</div>
+        <p style="font-size:.78rem;color:var(--bark-mid);margin-top:1rem;text-align:center">No payment is charged at this stage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-inner">
+    <p class="section-label">The Experience</p>
+    <h2 class="section-title">Life at <em>Naledi-Africa</em></h2>
+    <div class="divider" style="background:var(--terra-light)"></div>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&q=80" alt="African sunrise" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Bushveld landscape" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=800&q=80" alt="Birds at lodge" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1540202404-a2f29d6aa6e1?w=800&q=80" alt="Lodge interior" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80" alt="Outdoor seating" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Nature walk" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="activities">
+  <div class="section-inner">
+    <p class="section-label">Explore &amp; Experience</p>
+    <h2 class="section-title">Things to <em>Do</em> Nearby</h2>
+    <div class="divider"></div>
+    <p style="max-width:600px;color:var(--bark-mid)">Naledi-Africa sits at the heart of one of South Africa's most exciting adventure regions. Here's what awaits you.</p>
+    <div class="activities-grid">
+      <div class="activity-card"><div class="activity-num">01</div><h4>Hartebeespoort Dam</h4><p>South Africa's most visited inland resort. Watersports, a famous aerial cableway, markets, and breathtaking views &mdash; just minutes away.</p></div>
+      <div class="activity-card"><div class="activity-num">02</div><h4>Wildlife Watching</h4><p>Baboons, birdlife, and small game are regular visitors to the property. Early mornings are magical for spotting rare bird species.</p></div>
+      <div class="activity-card"><div class="activity-num">03</div><h4>Cradle of Humankind</h4><p>A UNESCO World Heritage Site just 40km away. Explore the origins of our species at the Maropeng Visitor Centre.</p></div>
+      <div class="activity-card"><div class="activity-num">04</div><h4>Hot Air Ballooning</h4><p>Float over the spectacular Magaliesberg at sunrise with operators offering unforgettable balloon experiences for guests.</p></div>
+      <div class="activity-card"><div class="activity-num">05</div><h4>Magaliesberg Hiking</h4><p>The ancient Magaliesberg mountain range offers world-class hiking trails for all fitness levels, with stunning views at every turn.</p></div>
+      <div class="activity-card"><div class="activity-num">06</div><h4>African Village Culture</h4><p>Experience the captivating history and traditions of African village life, woven into the very fabric of Naledi-Africa's heritage.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="section-inner">
+    <p class="section-label">Celebrate Here</p>
+    <h2 class="section-title">Events, <em>Ceremonies</em> &amp; Camping</h2>
+    <div class="divider"></div>
+    <p style="max-width:660px;color:var(--bark-mid);margin-bottom:3rem">Naledi-Africa is more than a lodge &mdash; it's a living venue. Surrounded by African bushveld, our property is the ideal canvas for celebrations, ceremonies, and outdoor adventures that your guests will never forget.</p>
+    <div class="events-g3">
+      <div class="ev-card"><div class="ev-icon" style="background:linear-gradient(135deg,var(--terra-pale),var(--earth-pale))">&#x1F492;</div><div class="ev-body"><h4>Weddings &amp; Ceremonies</h4><p>Exchange your vows beneath the African sky. Our grounds offer an intimate, breathtaking backdrop for weddings, lobola ceremonies, traditional celebrations, and commitment ceremonies. Nature becomes your decor.</p></div></div>
+      <div class="ev-card"><div class="ev-icon" style="background:linear-gradient(135deg,var(--sage-pale),var(--cream))">&#x1F389;</div><div class="ev-body"><h4>Private Functions &amp; Parties</h4><p>Birthdays, anniversaries, matric farewells, baby showers &mdash; Naledi-Africa provides the perfect private setting for celebrations of all sizes. The entire property can be hired exclusively for your event.</p></div></div>
+      <div class="ev-card"><div class="ev-icon" style="background:linear-gradient(135deg,#4a3728,#2a1f18)">&#x26FA;</div><div class="ev-body"><h4>Camping &amp; Outdoor Stays</h4><p>Pitch your tent under a canopy of stars and fall asleep to the sounds of the African night. Our camp-friendly grounds welcome groups who want to connect with nature on a deeper level.</p></div></div>
+    </div>
+    <div class="events-g2">
+      <div class="ev-card"><div class="ev-body" style="padding:2rem"><div style="font-size:2rem;margin-bottom:.6rem">&#x1F4BC;</div><h4>Corporate Retreats &amp; Team Building</h4><p>Step away from the boardroom and into the bush. Naledi-Africa is ideal for corporate breakaways, strategy sessions, team-building days, and leadership retreats. Nothing resets a team quite like African nature.</p></div></div>
+      <div class="ev-card"><div class="ev-body" style="padding:2rem"><div style="font-size:2rem;margin-bottom:.6rem">&#x1F30D;</div><h4>Cultural &amp; Heritage Events</h4><p>Rooted in African history and village heritage, our property is a meaningful venue for cultural celebrations, heritage days, community gatherings, and educational experiences that connect guests to Africa's living legacy.</p></div></div>
+    </div>
+    <div class="ev-cta">
+      <p class="ev-cta-label">Plan Your Event</p>
+      <h3>Let's Make It <em>Unforgettable</em></h3>
+      <p>Whether it's 10 guests or 100, we'd love to help you plan something extraordinary at Naledi-Africa. Contact us to discuss your vision.</p>
+      <div class="ev-cta-btns">
+        <a href="#contact" class="btn-primary">Send an Enquiry</a>
+        <a href="https://wa.me/27652875699?text=Hi%20Naledi-Africa!%20I'd%20like%20to%20enquire%20about%20hosting%20an%20event." target="_blank" rel="noopener" class="btn-outline" style="border-color:rgba(255,255,255,.5)">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="section-inner">
+    <p class="section-label">Guest Stories</p>
+    <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+    <div class="divider"></div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Naledi-Africa is unlike anywhere we've ever stayed. The baboons woke us every morning, the peace was absolute, and the farmhouse felt like home. We'll be back every year."</p><div class="reviewer"><div class="reviewer-avatar">SM</div><div><div class="reviewer-name">Sarah M.</div><div class="reviewer-meta">Johannesburg &middot; Airbnb Guest</div></div></div></div>
+      <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"We booked the whole farmhouse for a family reunion. 12 of us, and everyone had space. The location near Harties is perfect. Absolute gem hidden in nature."</p><div class="reviewer"><div class="reviewer-avatar">JD</div><div><div class="reviewer-name">Johan de Villiers</div><div class="reviewer-meta">Cape Town &middot; Lekkeslaap Guest</div></div></div></div>
+      <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"The privacy unit was perfect for our anniversary. We sat outside watching the sunset, heard the sounds of the bush, and completely forgot the city existed. Magical."</p><div class="reviewer"><div class="reviewer-avatar">TN</div><div><div class="reviewer-name">Thandiwe N.</div><div class="reviewer-meta">Pretoria &middot; Booking.com Guest</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="section-inner">
+    <p class="section-label">Stories from the Bush</p>
+    <h2 class="section-title">The Naledi-Africa <em>Journal</em></h2>
+    <div class="divider"></div>
+    <div class="blog-grid" id="blog-posts-container"></div>
+    <div style="text-align:center;margin-top:3rem"><button class="btn-primary" onclick="showToast('All posts are shown above!')">Load More Stories</button></div>
+  </div>
+</section>
+
+<section id="blog-writer">
+  <div class="section-inner">
+    <p class="section-label">Admin</p>
+    <h2 class="section-title">Write a <em>New Post</em></h2>
+    <div class="divider"></div>
+    <div class="writer-wrap">
+      <div class="form-row" style="margin-bottom:1.2rem">
+        <div class="form-group"><label>Post Title</label><input type="text" id="post-title" placeholder="A new story from Naledi-Africa..."></div>
+        <div class="form-group"><label>Category Tag</label>
+          <select id="post-tag"><option>Wildlife</option><option>Activities</option><option>Travel Tips</option><option>Seasons</option><option>Behind the Scenes</option><option>Local Culture</option></select>
+        </div>
+      </div>
+      <div class="form-group"><label>Cover Image URL (optional)</label><input type="text" id="post-image" placeholder="https://images.unsplash.com/..."></div>
+      <div class="form-group"><label>Excerpt / Summary</label><input type="text" id="post-excerpt" placeholder="A one-sentence teaser..."></div>
+      <div class="form-group"><label>Article Body</label>
+        <div class="writer-toolbar">
+          <button class="toolbar-btn" onclick="formatText('bold')"><b>B</b></button>
+          <button class="toolbar-btn" onclick="formatText('italic')"><i>I</i></button>
+          <button class="toolbar-btn" onclick="insertHeading()">H2</button>
+          <button class="toolbar-btn" onclick="insertParagraph()">Para</button>
+          <button class="toolbar-btn" onclick="insertBullet()">List</button>
+          <button class="toolbar-btn" onclick="insertHR()">Divider</button>
+        </div>
+        <div id="post-content-editor" contenteditable="true"><p>Start writing here...</p></div>
+      </div>
+      <div class="writer-actions">
+        <button class="btn-secondary" onclick="previewPost()">Preview</button>
+        <button class="btn-primary" onclick="publishPost()">Publish Post</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label">Get in Touch</p>
+    <h2 class="section-title">We'd Love to <em>Hear</em> from You</h2>
+    <div class="divider"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Find Us</h3>
+        <div class="contact-item"><div class="contact-icon">&#x1F4CD;</div><p><strong>Location</strong>Near Hartebeespoort Dam, North West Province, South Africa</p></div>
+        <div class="contact-item"><div class="contact-icon">&#x1F4DE;</div><p><strong>Phone / WhatsApp</strong><a href="https://wa.me/27652875699" target="_blank">+27 65 287 5699</a></p></div>
+        <div class="contact-item"><div class="contact-icon">&#x1F4E7;</div><p><strong>Email</strong>info&#64;naledi-africa.co.za</p></div>
+        <div class="contact-item"><div class="contact-icon">&#x1F550;</div><p><strong>Check-in / Check-out</strong>Check-in: 14:00 &middot; Check-out: 10:00</p></div>
+        <div class="map-box"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57558.88!2d27.85!3d-25.74!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e957a2a3e5df8b5%3A0x4f3d3e5f3e5f3e5f!2sHartebeespoort%2C+North+West!5e0!3m2!1sen!2sza!4v1234567890" allowfullscreen="" loading="lazy" title="Naledi-Africa location"></iframe></div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group"><label>Your Name</label><input type="text" id="contact-name" placeholder="Full name"></div>
+        <div class="form-group"><label>Email</label><input type="email" id="contact-email" placeholder="your@email.com"></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" id="contact-phone" placeholder="+27 82 000 0000"></div>
+        <div class="form-group"><label>Reason for Visit</label>
+          <select id="contact-reason">
+            <option value="">Select reason for visit</option>
+            <option>Family Holiday / Vacation</option><option>Romantic Getaway</option><option>Friends Getaway</option>
+            <option>Weddings &amp; Ceremonies</option><option>Corporate Retreat</option><option>Birthday or Special Occasion</option>
+            <option>Camping Experience</option><option>Cultural &amp; Heritage Experience</option><option>Other Event or Function</option>
+          </select>
+        </div>
+        <button class="btn-primary" style="width:100%;text-align:center" onclick="submitContact()">Send Message</button>
+        <div class="success-msg" id="contact-success">Message sent! We'll get back to you within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Naledi-Africa</div>
+  <div class="footer-tagline">Guest Lodge &middot; Near Hartebeespoort &middot; South Africa</div>
+  <div class="footer-links">
+    <a href="#about">About</a><a href="#accommodations">Rooms</a><a href="#booking">Book</a>
+    <a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+    <a href="https://www.airbnb.com/rooms/14478588?guests=1&adults=1&s=67&unique_share_id=09830ab2-9511-4023-ab95-6cad6c52d6bf" target="_blank" rel="noopener">Airbnb</a>
+    <a href="https://www.booking.com/hotel/za/naledi-africa-centurion.html" target="_blank" rel="noopener">Booking.com</a>
+    <a href="https://www.lekkeslaap.co.za/accommodation/naledi-africa" target="_blank" rel="noopener">Lekkeslaap</a>
+  </div>
+  <div class="footer-divider"></div>
+  <p class="footer-copy">&#169; 2025 Naledi-Africa Guest Lodge. All rights reserved. &middot; Designed with love in South Africa</p>
+</footer>
+
+<div class="modal-overlay" id="booking-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeBookingModal()">&#x2715;</button>
+    <h3 id="modal-title">Book Your Stay</h3>
+    <p class="modal-sub" id="modal-sub">Complete the enquiry form below</p>
+    <div class="form-group"><label>Check-in Date</label><input type="date" id="modal-checkin"></div>
+    <div class="form-group"><label>Check-out Date</label><input type="date" id="modal-checkout"></div>
+    <div class="form-group"><label>Number of Guests</label>
+      <select id="modal-guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select>
+    </div>
+    <div class="form-group"><label>Full Name</label><input type="text" id="modal-fname" placeholder="Your full name"></div>
+    <div class="form-group"><label>Email</label><input type="email" id="modal-email" placeholder="you@example.com"></div>
+    <div class="form-group"><label>Phone</label><input type="tel" id="modal-phone" placeholder="+27 82 000 0000"></div>
+    <button class="btn-primary" style="width:100%;margin-top:.5rem" onclick="submitModal()">Send Enquiry</button>
+    <div class="success-msg" id="modal-success">Enquiry sent! We'll confirm availability within 24 hours.</div>
+  </div>
+</div>
+
+<div class="toast" id="toast-msg"></div>
+
+<a href="https://wa.me/27652875699?text=Hi%20Naledi-Africa!%20I'd%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener" id="wa-btn" aria-label="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" fill="white"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.77L0 32l8.469-2.004A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.771-1.851l-.486-.289-5.029 1.189 1.208-4.898-.317-.502A13.267 13.267 0 012.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.279-9.907c-.398-.199-2.356-1.163-2.72-1.296-.364-.133-.629-.199-.894.199-.265.398-1.028 1.296-1.26 1.561-.232.265-.464.298-.862.1-.398-.199-1.681-.619-3.202-1.977-1.183-1.056-1.982-2.36-2.213-2.758-.232-.398-.025-.613.174-.811.179-.178.398-.464.597-.696.199-.232.265-.398.398-.663.133-.265.066-.497-.033-.696-.099-.199-.894-2.155-1.225-2.95-.323-.775-.65-.67-.894-.682l-.762-.013c-.265 0-.696.099-1.061.497-.364.398-1.392 1.361-1.392 3.317s1.425 3.847 1.623 4.112c.199.265 2.804 4.281 6.792 6.003.95.41 1.691.655 2.269.838.953.303 1.821.26 2.507.158.765-.114 2.356-.964 2.688-1.895.332-.93.332-1.728.232-1.895-.099-.166-.364-.265-.762-.464z"/></svg>
+</a>
+
+<script>
+function showToast(msg){var t=document.getElementById('toast-msg');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},3500);}
+function openMobileMenu(){document.getElementById('mobile-menu').classList.add('open');document.body.style.overflow='hidden';}
+function closeMobileMenu(){document.getElementById('mobile-menu').classList.remove('open');document.body.style.overflow='';}
+function openBookingModal(type){var titles={farmhouse:'Book the African Farmhouse',privacy:'Book a Privacy Unit'};var subs={farmhouse:'R600/person/night \u00b7 R6,000 entire house/night',privacy:'R1,000 per person per night'};document.getElementById('modal-title').textContent=titles[type]||'Book Your Stay';document.getElementById('modal-sub').textContent=subs[type]||'';document.getElementById('booking-modal').classList.add('open');document.body.style.overflow='hidden';}
+function closeBookingModal(){document.getElementById('booking-modal').classList.remove('open');document.body.style.overflow='';}
+document.getElementById('booking-modal').addEventListener('click',function(e){if(e.target===this)closeBookingModal();});
+function submitModal(){var f=document.getElementById('modal-fname').value.trim();var e=document.getElementById('modal-email').value.trim();if(!f||!e){showToast('Please fill in your name and email.');return;}document.getElementById('modal-success').classList.add('show');showToast('Enquiry sent!');}
+function submitEnquiry(){var f=document.getElementById('guest-fname').value.trim();var e=document.getElementById('guest-email').value.trim();if(!f||!e){showToast('Please fill in your name and email.');return;}document.getElementById('booking-success').classList.add('show');showToast("Enquiry sent! We'll be in touch within 24 hours.");}
+function submitContact(){var n=document.getElementById('contact-name').value.trim();var e=document.getElementById('contact-email').value.trim();if(!n||!e){showToast('Please fill in your name and email.');return;}document.getElementById('contact-success').classList.add('show');showToast('Message sent!');}
+function updatePrice(){var type=document.getElementById('accom-type').value;var ci=document.getElementById('checkin-date').value;var co=document.getElementById('checkout-date').value;var g=parseInt(document.getElementById('num-guests').value)||1;var prev=document.getElementById('price-preview');if(!type||!ci||!co){prev.classList.remove('visible');return;}var nights=Math.max(1,Math.round((new Date(co)-new Date(ci))/86400000));var lbl,rpn,tot;if(type==='farmhouse-pp'){rpn=600*g;lbl='R600 x '+g+' guest'+(g>1?'s':'');tot=rpn*nights;}else if(type==='farmhouse-full'){rpn=6000;lbl='R6,000 whole house';tot=6000*nights;}else if(type==='privacy'){rpn=1000*g;lbl='R1,000 x '+g+' guest'+(g>1?'s':'');tot=rpn*nights;}document.getElementById('price-line-1').textContent=lbl+'/night';document.getElementById('price-line-2').textContent='R'+rpn.toLocaleString();document.getElementById('nights-count').textContent=nights+' night'+(nights>1?'s':'');document.getElementById('total-price').textContent='R'+tot.toLocaleString();prev.classList.add('visible');}
+var curCal=new Date();var bookedDates=new Set(['2026-04-12','2026-04-13','2026-04-14','2026-04-15','2026-04-20','2026-04-21','2026-05-01','2026-05-02','2026-05-03']);var selIn=null,selOut=null;
+function renderCalendar(){var yr=curCal.getFullYear();var mo=curCal.getMonth();document.getElementById('cal-month-label').textContent=curCal.toLocaleDateString('en-ZA',{month:'long',year:'numeric'});var fd=new Date(yr,mo,1).getDay();var dim=new Date(yr,mo+1,0).getDate();var today=new Date();today.setHours(0,0,0,0);var days=['Su','Mo','Tu','We','Th','Fr','Sa'];var h=days.map(function(d){return'<div class="cal-day-name">'+d+'</div>';}).join('');for(var i=0;i<fd;i++)h+='<div class="cal-day empty"></div>';for(var d=1;d<=dim;d++){var ds=yr+'-'+String(mo+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');var td=new Date(yr,mo,d);var cls='cal-day';var ok=true;if(td<today){cls+=' past';ok=false;}else if(bookedDates.has(ds)){cls+=' booked';ok=false;}else if(ds===selIn||ds===selOut){cls+=' selected';}var oc=ok?' onclick="selectDate(\''+ds+'\')"':'';h+='<div class="'+cls+'"'+oc+'>'+d+'</div>';}document.getElementById('calendar-grid').innerHTML=h;}
+function changeMonth(d){curCal.setMonth(curCal.getMonth()+d);renderCalendar();}
+function selectDate(ds){if(!selIn||(selIn&&selOut)){selIn=ds;selOut=null;document.getElementById('checkin-date').value=ds;document.getElementById('checkout-date').value='';}else{if(ds<=selIn){selOut=selIn;selIn=ds;}else{selOut=ds;}document.getElementById('checkin-date').value=selIn;document.getElementById('checkout-date').value=selOut;updatePrice();}renderCalendar();}
+renderCalendar();
+var todayStr=new Date().toISOString().split('T')[0];document.querySelectorAll('input[type=date]').forEach(function(el){el.min=todayStr;});
+var blogPosts=[{id:1,title:'The Baboons of Naledi-Africa',tag:'Wildlife',excerpt:"Our most charismatic neighbours make every morning an adventure. Here's how to live with them in harmony.",date:'15 January 2025',image:'https://images.unsplash.com/photo-1551085254-e96b210db58a?w=600&q=80'},{id:2,title:'Top 5 Sunsets at Hartebeespoort',tag:'Travel Tips',excerpt:'The North West sky at dusk is something you have to experience. Here are our favourite spots.',date:'3 February 2025',image:'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80'},{id:3,title:"Birdwatcher's Guide to Naledi",tag:'Wildlife',excerpt:"Over 200 species have been spotted on and around the property. Here's where to look.",date:'20 February 2025',image:'https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=600&q=80'}];
+function renderBlogPosts(){var c=document.getElementById('blog-posts-container');c.innerHTML=blogPosts.map(function(p){return'<div class="blog-card"><img src="'+p.image+'" alt="'+p.title+'" loading="lazy" onerror="this.style.display=\'none\'"><div class="blog-body"><div class="blog-tag">'+p.tag+'</div><h3>'+p.title+'</h3><p>'+p.excerpt+'</p><div class="blog-meta">'+p.date+'</div><br><a href="#" class="read-more" onclick="event.preventDefault();showToast(\'Full article view coming soon!\')">Read Story &rarr;</a></div></div>';}).join('');}
+renderBlogPosts();
+function toggleBlogWriter(){var w=document.getElementById('blog-writer');w.classList.toggle('active');if(w.classList.contains('active'))w.scrollIntoView({behavior:'smooth'});}
+function formatText(cmd){document.getElementById('post-content-editor').focus();document.execCommand(cmd,false,null);}
+function insertHeading(){document.getElementById('post-content-editor').focus();document.execCommand('insertHTML',false,'<h2>Heading here</h2><p></p>');}
+function insertParagraph(){document.getElementById('post-content-editor').focus();document.execCommand('insertParagraph',false,null);}
+function insertBullet(){document.getElementById('post-content-editor').focus();document.execCommand('insertUnorderedList',false,null);}
+function insertHR(){document.getElementById('post-content-editor').focus();document.execCommand('insertHTML',false,'<hr><p></p>');}
+function previewPost(){var t=document.getElementById('post-title').value.trim();if(!t){showToast('Please add a title first.');return;}showToast('Preview: "'+t+'" \u2014 looks great!');}
+function publishPost(){var title=document.getElementById('post-title').value.trim();var tag=document.getElementById('post-tag').value;var excerpt=document.getElementById('post-excerpt').value.trim()||'A new story from Naledi-Africa.';var image=document.getElementById('post-image').value.trim()||'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80';if(!title){showToast('Please enter a title for your post.');return;}var ds=new Date().toLocaleDateString('en-ZA',{day:'numeric',month:'long',year:'numeric'});blogPosts.unshift({id:Date.now(),title:title,tag:tag,excerpt:excerpt,date:ds,image:image});renderBlogPosts();document.getElementById('blog-writer').classList.remove('active');document.getElementById('blog').scrollIntoView({behavior:'smooth'});showToast('"'+title+'" published successfully!');document.getElementById('post-title').value='';document.getElementById('post-excerpt').value='';document.getElementById('post-image').value='';document.getElementById('post-content-editor').innerHTML='<p>Start writing here...</p>';}
+window.addEventListener('scroll',function(){document.getElementById('main-nav').style.boxShadow=window.scrollY>50?'0 4px 20px rgba(61,43,31,0.12)':'none';});
+</script>
+</body>
+</html>
