@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Naledi-Africa Guest Lodge | Hennops River Valley</title>
+  <meta name="description" content="Naledi-Africa is a guest lodge at the foot of the Magaliesburg Mountain Ranges, along the banks of the Hennops River. Home to Credo Mutwa's cultural village.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ===== RESET & BASE ===== */
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    body{font-family:'Manrope',system-ui,sans-serif;font-weight:400;line-height:1.7;color:#0a0a0a;background:#f6f5f2;overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    a{text-decoration:none;color:inherit}
+    button{font-family:inherit;cursor:pointer;border:none;background:none}
+    ul{list-style:none}
+    input,select,textarea{font-family:inherit;font-size:16px}
+
+    /* ===== VARIABLES ===== */
+    :root{
+      --black:#0a0a0a;--white:#ffffff;--warm-white:#f6f5f2;
+      --sage:#7a8b6e;--forest:#4a553e;--earth:#b8986a;
+      --sage-10:rgba(122,139,110,0.10);--sage-30:rgba(122,139,110,0.30);
+      --black-60:rgba(10,10,10,0.60);--black-40:rgba(10,10,10,0.40);
+      --white-10:rgba(255,255,255,0.10);--earth-20:rgba(184,152,106,0.20);
+      --whatsapp:#25D366;
+      --ease-smooth:cubic-bezier(0.22,1,0.36,1);
+      --ease-out:cubic-bezier(0.16,1,0.3,1);
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    .font-label{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;line-height:1.4}
+    .font-nav{font-size:14px;font-weight:400;letter-spacing:0.02em;line-height:1}
+    .font-cta{font-size:14px;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;line-height:1}
+    .font-body{font-size:16px;font-weight:400;line-height:1.7}
+    .font-body-small{font-size:14px;font-weight:400;line-height:1.6}
+    .font-h1{font-size:clamp(24px,2.5vw,36px);font-weight:500;line-height:1.2;letter-spacing:-0.5px}
+    .font-h2{font-size:clamp(20px,2vw,28px);font-weight:500;line-height:1.3;letter-spacing:-0.3px}
+    .font-h3{font-size:clamp(18px,1.6vw,22px);font-weight:500;line-height:1.3}
+    .font-price{font-size:clamp(20px,1.7vw,24px);font-weight:600;line-height:1.2}
+    .font-display-xl{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(48px,10vw,120px);font-weight:400;line-height:1;letter-spacing:-2px}
+    .font-display-l{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(40px,7vw,90px);font-weight:400;line-height:1.05;letter-spacing:-1.5px}
+    .font-display-m{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(32px,5vw,64px);font-weight:400;line-height:1.1;letter-spacing:-1px}
+
+    @media(min-width:768px){
+      .font-body{font-size:18px}
+      .font-body-small{font-size:16px}
+      .font-cta{font-size:16px}
+      .font-label{font-size:12px}
+    }
+
+    /* ===== LAYOUT ===== */
+    .section-padding{padding:80px 0}
+    .content-padding{padding-left:20px;padding-right:20px}
+    .max-w-content{max-width:1400px;margin:0 auto}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:40px}
+    .grid-3{display:grid;grid-template-columns:1fr;gap:24px}
+    .grid-4{display:grid;grid-template-columns:1fr;gap:24px}
+    .flex-center{display:flex;align-items:center;justify-content:center}
+    .flex-between{display:flex;align-items:center;justify-content:space-between}
+
+    @media(min-width:768px){
+      .section-padding{padding:120px 0}
+      .content-padding{padding-left:40px;padding-right:40px}
+      .grid-2{grid-template-columns:repeat(2,1fr)}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .grid-4{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(min-width:1024px){
+      .section-padding{padding:160px 0}
+      .content-padding{padding-left:80px;padding-right:80px}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .grid-4{grid-template-columns:repeat(2,1fr);gap:32px}
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 32px;border-radius:9999px;font-size:14px;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;transition:all .3s var(--ease-smooth);cursor:pointer}
+    .btn-pill svg{width:16px;height:16px;transition:transform .3s}
+    .btn-pill:hover svg{transform:translateX(6px)}
+    .btn-earth{border:1px solid var(--earth);color:var(--earth);background:transparent}
+    .btn-earth:hover{background:var(--earth-20)}
+    .btn-earth-filled{background:var(--earth);color:var(--black);border:1px solid var(--earth)}
+    .btn-earth-filled:hover{background:var(--earth);opacity:.9}
+    .btn-sage{border:1px solid var(--sage);color:var(--sage);background:transparent}
+    .btn-sage:hover{background:var(--sage-10)}
+    .btn-white{border:1px solid var(--white-10);color:var(--white);background:transparent}
+    .btn-white:hover{background:var(--white-10)}
+    .btn-whatsapp{background:var(--whatsapp);color:var(--white);padding:18px 40px;box-shadow:0 4px 16px rgba(37,211,102,.3)}
+    .btn-whatsapp:hover{background:#20bd5a;box-shadow:0 6px 24px rgba(37,211,102,.4);transform:translateY(-2px)}
+    .btn-whatsapp svg{fill:currentColor}
+
+    @media(min-width:768px){
+      .btn-pill{padding:18px 36px;font-size:16px}
+    }
+
+    /* ===== NAVIGATION ===== */
+    .nav{position:fixed;top:0;left:0;right:0;z-index:100;height:64px;transition:all .3s}
+    .nav.scrolled{background:rgba(246,245,242,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--sage-30)}
+    .nav.scrolled .nav-link{color:var(--black)}
+    .nav.scrolled .nav-logo{filter:brightness(0)}
+    .nav.scrolled .nav-cta{border-color:var(--earth);color:var(--black);background:var(--earth)}
+    .nav.scrolled .nav-cta:hover{background:var(--earth-20)}
+    .nav.scrolled .menu-btn{color:var(--black)}
+    .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .nav-logo{height:44px;width:auto;transition:filter .3s;filter:brightness(0) invert(1)}
+    .nav-links{display:none;align-items:center;gap:32px}
+    .nav-link{font-size:14px;font-weight:400;position:relative;color:var(--white);transition:color .3s}
+    .nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:currentColor;transition:width .3s}
+    .nav-link:hover::after{width:100%}
+    .nav-cta{display:none}
+    .menu-btn{display:block;color:var(--white);padding:8px;transition:color .3s;z-index:110}
+
+    @media(min-width:1024px){
+      .nav{height:80px}
+      .nav-logo{height:52px}
+      .nav-links{display:flex}
+      .nav-cta{display:inline-flex}
+      .menu-btn{display:none}
+    }
+
+    /* ===== MOBILE MENU ===== */
+    .mobile-menu{position:fixed;inset:0;z-index:110;background:var(--white);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;opacity:0;pointer-events:none;transition:opacity .4s}
+    .mobile-menu.open{opacity:1;pointer-events:auto}
+    .mobile-menu a{font-family:'Instrument Serif',Georgia,serif;font-size:36px;color:var(--black);transition:color .3s}
+    .mobile-menu a:hover{color:var(--sage)}
+    .mobile-menu .btn-pill{margin-top:16px}
+    .menu-close{position:absolute;top:80px;right:20px;color:var(--black);padding:12px;z-index:111;background:var(--warm-white);border-radius:50%;width:48px;height:48px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:all .3s}
+    .menu-close:hover{background:var(--sage);color:var(--white)}
+
+    /* ===== HERO ===== */
+    .hero{position:relative;width:100%;min-height:100dvh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .hero-bg{position:absolute;inset:0;z-index:0}
+    .hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.3) 0%,rgba(10,10,10,.5) 50%,rgba(10,10,10,.7) 100%);z-index:1}
+    .hero-content{position:relative;z-index:10;text-align:center;padding:0 20px;max-width:800px}
+    .hero-label{color:rgba(255,255,255,.7);margin-bottom:20px;display:block}
+    .hero-headline{color:var(--white)}
+    .hero-headline span{display:block}
+    .hero-subtitle{color:rgba(255,255,255,.8);max-width:560px;margin:24px auto 0}
+    .hero-buttons{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:40px}
+    .scroll-indicator{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:10;display:flex;flex-direction:column;align-items:center;animation:bounce 2s ease-in-out infinite;opacity:0;transition:opacity .4s}
+    .scroll-indicator.show{opacity:1}
+    .scroll-indicator .line{width:1px;height:48px;background:rgba(255,255,255,.4)}
+    .scroll-indicator .dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.4);margin-top:-2px}
+
+    @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+    @media(min-width:768px){
+      .hero-subtitle{margin-top:32px}
+      .hero-buttons{flex-direction:row;justify-content:center}
+      .scroll-indicator .line{height:60px}
+    }
+
+    /* ===== ANIMATIONS ===== */
+    .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s var(--ease-smooth),transform .7s var(--ease-smooth)}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .reveal-delay-1{transition-delay:.1s}.reveal-delay-2{transition-delay:.2s}.reveal-delay-3{transition-delay:.3s}.reveal-delay-4{transition-delay:.4s}.reveal-delay-5{transition-delay:.5s}
+    .stagger-children .reveal-child{opacity:0;transform:translateY(40px);transition:opacity .6s var(--ease-smooth),transform .6s var(--ease-smooth)}
+    .stagger-children.visible .reveal-child{opacity:1;transform:translateY(0)}
+    .stagger-children.visible .reveal-child:nth-child(1){transition-delay:0s}
+    .stagger-children.visible .reveal-child:nth-child(2){transition-delay:.1s}
+    .stagger-children.visible .reveal-child:nth-child(3){transition-delay:.2s}
+    .stagger-children.visible .reveal-child:nth-child(4){transition-delay:.3s}
+    .stagger-children.visible .reveal-child:nth-child(5){transition-delay:.4s}
+    .stagger-children.visible .reveal-child:nth-child(6){transition-delay:.5s}
+
+    /* ===== ABOUT ===== */
+    .about-image{border-radius:16px;overflow:hidden;max-height:600px}
+    .about-image img{width:100%;height:100%;object-fit:cover;min-height:300px}
+    .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:60px;padding-top:40px;border-top:1px solid var(--sage-30)}
+    .stat-number{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(36px,4vw,64px);font-weight:400;line-height:1.1;color:var(--black)}
+    .stat-label{font-size:14px;color:var(--black-60);margin-top:4px}
+
+    @media(min-width:768px){
+      .about-grid{grid-template-columns:55% 45%}
+      .stats-grid{grid-template-columns:repeat(3,1fr)}
+    }
+
+    /* ===== ACCOMMODATIONS ===== */
+    .acc-card{background:var(--white);border-radius:16px;overflow:hidden;border:1px solid var(--sage-30);box-shadow:0 4px 24px rgba(10,10,10,.06);transition:all .3s var(--ease-out);cursor:pointer}
+    .acc-card:hover{transform:translateY(-8px);box-shadow:0 8px 40px rgba(10,10,10,.1)}
+    .acc-card:hover .acc-img{transform:scale(1.05)}
+    .acc-img-wrap{aspect-ratio:3/2;overflow:hidden}
+    .acc-img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease-out)}
+    .acc-body{padding:24px}
+    .acc-name{font-size:20px;font-weight:500;color:var(--black);line-height:1.3;margin-bottom:4px}
+    .acc-config{font-size:14px;color:var(--sage);margin-bottom:12px}
+    .acc-desc{font-size:14px;color:var(--black-60);line-height:1.6;margin-bottom:16px}
+    .acc-price{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--earth)}
+    .bathroom-teaser{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:16px 24px;margin-top:40px;justify-content:center}
+    .bathroom-teaser svg{color:var(--sage);width:20px;height:20px;flex-shrink:0}
+    .bathroom-teaser span{font-size:14px;color:rgba(255,255,255,.7)}
+
+    /* ===== GALLERY ===== */
+    .gallery-strip{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;display:flex;gap:16px;padding:0 20px 20px;scrollbar-width:none}
+    .gallery-strip::-webkit-scrollbar{display:none}
+    .gallery-item{flex-shrink:0;width:85vw;max-width:500px;height:300px;border-radius:16px;overflow:hidden;cursor:pointer;scroll-snap-align:start}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .gallery-item:hover img{transform:scale(1.05)}
+
+    @media(min-width:768px){
+      .gallery-item{width:60vw;max-width:700px;height:400px}
+      .gallery-strip{padding:0 40px 20px;gap:20px}
+    }
+    @media(min-width:1024px){
+      .gallery-item{width:45vw;max-width:700px;height:450px}
+      .gallery-strip{padding:0 80px 20px;gap:24px}
+    }
+
+    /* ===== CREDO HERITAGE ===== */
+    .credo-hero{position:relative;height:60vh;min-height:400px;overflow:hidden}
+    .credo-hero img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;object-position:top}
+    .credo-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(to top,var(--black) 0%,rgba(10,10,10,.6) 50%,rgba(10,10,10,.3) 100%);z-index:1}
+    .credo-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(10,10,10,.6) 0%,transparent 70%);z-index:1}
+    .credo-hero-content{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:0 20px 48px}
+    .credo-quote{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(24px,4vw,48px);font-weight:400;line-height:1.2;color:var(--white);font-style:italic}
+    .credo-quote-sub{color:rgba(255,255,255,.6);margin-top:16px}
+    .highlight-card{background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px;transition:all .3s}
+    .highlight-card:hover{background:rgba(255,255,255,.1);border-color:var(--white-20)}
+    .highlight-card svg{color:var(--earth);width:32px;height:32px;margin-bottom:16px}
+    .highlight-card h3{font-size:20px;font-weight:500;color:var(--white);margin-bottom:12px}
+    .highlight-card p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.6}
+    .book-card{background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:24px;transition:all .3s}
+    .book-card:hover{border-color:var(--earth)}
+    .book-card h4{font-size:18px;font-weight:500;color:var(white);margin-bottom:4px}
+    .book-card .year{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--earth);margin-bottom:8px}
+    .book-card p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.6}
+    .award-item{text-align:center;padding:16px}
+    .award-year{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(28px,3vw,48px);color:var(--earth);line-height:1}
+    .award-desc{font-size:14px;color:rgba(255,255,255,.6);margin-top:8px;line-height:1.5}
+
+    /* ===== VISITORS ===== */
+    .visitor-card{background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px;transition:all .3s var(--ease-out)}
+    .visitor-card:hover{background:rgba(255,255,255,.1);border-color:var(--earth);transform:translateY(-4px)}
+    .visitor-card svg{color:var(--earth);width:28px;height:28px;margin-bottom:16px}
+    .visitor-card h3{font-size:18px;font-weight:500;color:var(--white);margin-bottom:4px}
+    .visitor-card .role{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--earth);margin-bottom:12px}
+    .visitor-card p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.6}
+
+    /* ===== BOOKING ===== */
+    .booking-card{background:var(--white);border:1px solid var(--sage-30);border-radius:24px;padding:32px;box-shadow:0 4px 24px rgba(10,10,10,.06)}
+    .form-group{margin-bottom:20px}
+    .form-label{display:block;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--black-60);margin-bottom:6px}
+    .form-input{width:100%;padding:14px 16px;border:1px solid var(--sage-30);border-radius:8px;font-size:15px;color:var(--black);outline:none;transition:all .2s;background:var(--white)}
+    .form-input:focus{border-color:var(--earth);box-shadow:0 0 0 3px rgba(184,152,106,.15)}
+    .info-card{background:var(--sage-10);border-radius:16px;padding:32px}
+    .platform-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+    @media(min-width:768px){
+      .booking-card{padding:48px}
+      .booking-grid{grid-template-columns:55% 45%}
+    }
+
+    /* ===== EXPLORE ===== */
+    .filter-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+    .filter-tab{padding:12px 24px;border-radius:9999px;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;border:1px solid var(--sage-30);color:var(--black-60);background:transparent;cursor:pointer;transition:all .3s}
+    .filter-tab.active{background:var(--sage);color:var(--white);border-color:var(--sage)}
+    .filter-tab:not(.active):hover{border-color:var(--sage);color:var(--sage)}
+    .attraction-card{background:var(--sage-10);border:1px solid transparent;border-radius:16px;overflow:hidden;transition:all .3s}
+    .attraction-card:hover{border-color:var(--sage-30)}
+    .attr-img{aspect-ratio:3/2;overflow:hidden}
+    .attr-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .attraction-card:hover .attr-img img{transform:scale(1.05)}
+    .attr-body{padding:24px}
+    .attr-num{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--earth);margin-bottom:8px;display:block}
+    .attr-title{font-size:20px;font-weight:500;color:var(--black);margin-bottom:10px}
+    .attr-desc{font-size:14px;color:var(--black-60);line-height:1.6;margin-bottom:16px}
+    .attr-link{font-size:14px;color:var(--sage);display:inline-flex;align-items:center;gap:6px;transition:all .3s}
+    .attr-link:hover{text-decoration:underline}
+    .attr-card-icon{background:var(--sage-10);display:flex;align-items:center;justify-content:center;aspect-ratio:3/2}
+    .attr-card-icon svg{width:48px;height:48px;color:var(--sage);opacity:.4}
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonial-section{position:relative;overflow:hidden}
+    .testimonial-bg{position:absolute;inset:0;opacity:.06;z-index:0;background-size:cover;background-position:center}
+    .star-icon{color:var(--earth);width:20px;height:20px;fill:currentColor}
+    .testimonial-quote{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(22px,4vw,48px);font-weight:400;line-height:1.2;color:var(--white);font-style:italic}
+    .testimonial-author{font-size:12px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:32px}
+
+    /* ===== CONTACT ===== */
+    .contact-card{background:var(--white);border:1px solid var(--sage-30);border-radius:24px;padding:32px;box-shadow:0 4px 24px rgba(10,10,10,.06)}
+    .contact-info-card{background:var(--sage-10);border-radius:16px;padding:32px}
+    .contact-row{display:flex;align-items:center;gap:12px;color:var(--black);transition:color .3s}
+    .contact-row:hover{color:var(--sage)}
+    .contact-row svg{color:var(--sage);width:18px;height:18px;flex-shrink:0}
+    .social-btn{width:48px;height:48px;border-radius:50%;background:var(--sage-10);display:flex;align-items:center;justify-content:center;color:var(--sage);transition:all .3s}
+    .social-btn:hover{background:var(--sage);color:var(--white)}
+    .map-wrap{aspect-ratio:16/9;border-radius:8px;overflow:hidden;margin-top:16px}
+    .map-wrap iframe{width:100%;height:100%;border:0}
+
+    @media(min-width:768px){
+      .contact-card{padding:48px}
+      .contact-grid{grid-template-columns:1fr 1fr}
+    }
+
+    /* ===== FOOTER ===== */
+    .footer{background:var(--black);color:var(--white)}
+    .footer-logo{height:56px;width:auto;filter:brightness(0) invert(1);opacity:.8}
+    .footer-link{font-size:14px;color:rgba(255,255,255,.6);transition:color .3s}
+    .footer-link:hover{color:var(--white)}
+    .footer-divider{border-top:1px solid var(--white-10);margin:40px 0}
+    .footer-bottom{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+    .footer-social{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);transition:all .3s}
+    .footer-social:hover{background:var(--whatsapp);color:var(--white)}
+
+    /* ===== WHATSAPP FAB ===== */
+    .wa-fab{position:fixed;bottom:24px;right:24px;z-index:90;width:60px;height:60px;background:var(--whatsapp);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:all .3s;animation:wa-pulse 3s ease-in-out infinite}
+    .wa-fab:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.45)}
+    .wa-fab svg{width:28px;height:28px;color:var(--white);fill:var(--white)}
+    @keyframes wa-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+
+    /* ===== LIGHTBOX ===== */
+    .lightbox{position:fixed;inset:0;z-index:200;background:rgba(10,10,10,.95);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+    .lightbox.active{opacity:1;pointer-events:auto}
+    .lightbox img{max-width:100%;max-height:90vh;object-fit:contain;border-radius:8px}
+    .lightbox-close{position:absolute;top:20px;right:20px;color:rgba(255,255,255,.7);padding:8px;transition:color .3s;z-index:201}
+    .lightbox-close:hover{color:var(--white)}
+
+    /* ===== UTILITIES ===== */
+    .text-center{text-align:center}
+    .text-sage{color:var(--sage)}
+    .text-earth{color:var(--earth)}
+    .text-white{color:var(--white)}
+    .text-white-60{color:rgba(255,255,255,.6)}
+    .text-white-70{color:rgba(255,255,255,.7)}
+    .text-black{color:var(--black)}
+    .text-black-60{color:var(--black-60)}
+    .bg-warm-white{background:var(--warm-white)}
+    .bg-black{background:var(--black)}
+    .bg-forest{background:var(--forest)}
+    .mt-4{margin-top:16px}.mt-6{margin-top:24px}.mt-8{margin-top:32px}.mt-10{margin-top:40px}.mt-12{margin-top:48px}.mt-16{margin-top:64px}.mt-20{margin-top:80px}
+    .mb-4{margin-bottom:16px}.mb-6{margin-bottom:24px}.mb-8{margin-bottom:32px}.mb-10{margin-bottom:40px}.mb-12{margin-bottom:48px}.mb-16{margin-bottom:64px}
+    .mx-auto{margin-left:auto;margin-right:auto}
+    .max-w-sm{max-width:400px}.max-w-md{max-width:560px}.max-w-lg{max-width:640px}.max-w-xl{max-width:800px}
+    .flex{display:flex}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.gap-2{gap:8px}.gap-3{gap:12px}.gap-4{gap:16px}.gap-6{gap:24px}
+    .grid{display:grid}
+    .rounded-lg{border-radius:16px}.rounded-md{border-radius:12px}.rounded-sm{border-radius:8px}
+    .p-6{padding:24px}.p-8{padding:32px}
+    .pt-10{padding-top:40px}.pt-12{padding-top:48px}.pb-10{padding-bottom:40px}
+    .border-t{border-top:1px solid}
+    .space-y-3 > * + *{margin-top:12px}.space-y-4 > * + *{margin-top:16px}
+    .line-clamp-2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .w-full{width:100%}.h-full{height:100%}
+    .hidden{display:none}
+    .overflow-hidden{overflow:hidden}
+    .relative{position:relative}.z-10{z-index:10}
+    .block{display:block}
+    .resize-none{resize:none}
+    .appearance-none{-webkit-appearance:none;appearance:none}
+    .italic{font-style:italic}
+    .leading-tight{line-height:1.2}
+
+    @media(min-width:768px){
+      .md-flex{display:flex}.md-grid-2{grid-template-columns:repeat(2,1fr)}
+      .md-block{display:block}
+    }
+    @media(min-width:1024px){
+      .lg-grid-2{grid-template-columns:repeat(2,1fr)}
+      .lg-grid-3{grid-template-columns:repeat(3,1fr)}
+    }
+  
+    /* ===== ROOM MODAL ===== */
+    .room-modal{position:fixed;inset:0;z-index:200;background:rgba(10,10,10,.92);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+    .room-modal.active{opacity:1;pointer-events:auto}
+    .room-modal-content{position:relative;background:var(--black);border:1px solid var(--white-10);border-radius:16px;max-width:800px;width:100%;max-height:90vh;overflow-y:auto;overflow-x:hidden}
+    .room-modal-close{position:absolute;top:16px;right:16px;z-index:10;width:40px;height:40px;border-radius:50%;background:rgba(10,10,10,.6);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;color:var(--white);transition:all .3s}
+    .room-modal-close:hover{background:var(--white);color:var(--black)}
+    .room-modal-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px 16px 0 0}
+    .room-modal-body{padding:32px}
+    .room-modal-body h3{font-family:'Instrument Serif',Georgia,serif;font-size:32px;color:var(--white);margin-bottom:8px}
+    .room-modal-body .config{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);margin-bottom:20px}
+    .room-modal-body p{font-size:15px;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:16px}
+    .room-modal-body strong{color:var(--white)}
+    .room-modal-body ul{margin:16px 0;padding-left:20px}
+    .room-modal-body ul li{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:8px;line-height:1.5}
+    .room-modal-body .price{font-size:20px;font-weight:600;color:var(--earth);margin:24px 0}
+    @media(max-width:640px){
+      .room-modal-content{max-height:95vh;border-radius:12px}
+      .room-modal-body{padding:24px}
+      .room-modal-body h3{font-size:24px}
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav scrolled" id="navbar">
+  <div class="max-w-content content-padding nav-inner">
+    <a href="#" class="nav-logo-link">
+      <img src="images/logo.png" alt="Naledi-Africa" class="nav-logo">
+    </a>
+    <nav class="nav-links">
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#accommodations" class="nav-link">Accommodations</a>
+      <a href="#heritage" class="nav-link">Heritage</a>
+      <a href="#booking" class="nav-link">Booking</a>
+      <a href="#explore" class="nav-link">Explore</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#booking" class="btn-pill btn-earth-filled nav-cta">Book Now</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="menu-close" id="menuClose" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="#about" class="mobile-link">Our Story</a>
+  <a href="#accommodations" class="mobile-link">Accommodations</a>
+  <a href="#heritage" class="mobile-link">Heritage</a>
+  <a href="#booking" class="mobile-link">Booking</a>
+  <a href="#explore" class="mobile-link">Explore</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <a href="#booking" class="btn-pill btn-earth-filled">Book Now</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-bg"><img src="images/blue-hero-v2.png?v=2" alt="Naledi-Africa mountain twilight" loading="eager" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="font-label hero-label reveal">GUEST LODGE &bull; HENNOPS RIVER VALLEY</span>
+    <h1 class="hero-headline font-display-xl reveal reveal-delay-1">
+      <span>Welcome</span>
+      <span>Home</span>
+    </h1>
+    <p class="font-body hero-subtitle reveal reveal-delay-2">
+      Naledi-Africa is a guest lodge on a farm situated at the foot of the Magaliesburg Mountain Ranges, along the banks of the Hennop's River.
+    </p>
+    <div class="hero-buttons reveal reveal-delay-3">
+      <a href="https://wa.me/27825316672?text=Good%20Day!%20I'd%20like%20to%20book%20a%20stay%20at%20Naledi%20Africa." target="_blank" class="btn-pill btn-whatsapp" style="display:inline-flex;align-items:center;gap:10px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book via WhatsApp
+      </a>
+      <a href="#explore" class="btn-pill btn-white">Explore</a>
+    </div>
+  </div>
+  <div class="scroll-indicator" id="scrollInd">
+    <div class="line"></div>
+    <div class="dot"></div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="bg-warm-white section-padding" id="about">
+  <div class="max-w-content content-padding">
+    <div class="grid-2 about-grid" style="align-items:center">
+      <div class="about-image reveal">
+        <img src="images/about-collage.jpg" alt="Naledi-Africa collage of rooms, mountain views, and Credo Mutwa artwork" loading="lazy">
+      </div>
+      <div style="padding-left:0">
+        <span class="font-label text-sage block mb-5 reveal">OUR STORY</span>
+        <h2 class="font-display-l text-black reveal reveal-delay-1">Where nature meets heritage</h2>
+        <p class="font-body text-black-60 mt-6 reveal reveal-delay-2">
+          We are 20 minutes from Hartbeespoort Dam, Fourways, and Pretoria. The perfect place to get away from it all, Naledi-Africa offers a bush experience that blends the captivating history of an African village with modern comforts.
+        </p>
+        <p class="font-body text-black-60 mt-4 reveal reveal-delay-3">
+          Immerse yourself in the tranquility of nature as you relax, surrounded by the sights and sounds of the wild. Listen to the playful baboons and vibrant birdlife that call this haven home.
+        </p>
+        <p class="font-body text-black-60 mt-4 reveal reveal-delay-4">
+          Our property carries a profound spiritual legacy &mdash; it was once home to Vusamazulu Credo Mutwa, the renowned Zulu sangoma and guardian of African wisdom, who lived here for over a decade and built one of his iconic cultural villages with his own hands.
+        </p>
+        <div class="mt-8 reveal reveal-delay-5">
+          <a href="#booking" class="btn-pill btn-earth">Book your stay today
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="reveal">
+        <div class="stat-number" data-count="4">0</div>
+        <p class="stat-label">Unique Units</p>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="stat-number" data-count="12">0</div>
+        <p class="stat-label">Guests Capacity</p>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="stat-number" data-count="20" data-suffix=" min">0</div>
+        <p class="stat-label">From Pretoria</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Accommodations -->
+<section class="bg-black section-padding" id="accommodations">
+  <div class="max-w-content content-padding">
+    <span class="font-label text-sage block mb-5 reveal">ACCOMMODATIONS</span>
+    <h2 class="font-display-l text-white reveal reveal-delay-1">Your African retreat</h2>
+    <p class="font-body text-white-60 mt-6 max-w-lg reveal reveal-delay-2">
+      A 4 Bedroom farmhouse sleeping up to 12 guests, with 2 shared bathrooms, a kitchenette, and a private veranda for every room. All rooms feature large glass doors with views of the river and the Magaliesburg mountains.
+    </p>
+
+    <div class="grid-2 mt-16" style="gap:24px">
+      <!-- Meetsing -->
+      <div class="acc-card reveal reveal-delay-1" onclick="openRoomModal('meetsing')">
+        <div class="acc-img-wrap"><img src="images/room-meetsing.jpg" alt="Meetsing room" class="acc-img" loading="lazy"></div>
+        <div class="acc-body">
+          <h3 class="acc-name">Meetsing @ Naledi-Africa</h3>
+          <p class="acc-config">Unit 1 &bull; 2 Single Beds</p>
+          <p class="acc-desc">Two single beds with built-in cupboards, large glass window and door looking out at the mountain and river. Small veranda with a wooden bench and table, plus a makeup table with mirror.</p>
+          <span class="acc-price">From R600 / person / night</span>
+        </div>
+      </div>
+      <!-- Mokgadi -->
+      <div class="acc-card reveal reveal-delay-2" onclick="openRoomModal('mokgadi')">
+        <div class="acc-img-wrap"><img src="images/bathroom.jpg" alt="Bathroom with bath and shower" class="acc-img" loading="lazy"></div>
+        <div class="acc-body">
+          <h3 class="acc-name">Mokgadi @ Naledi-Africa</h3>
+          <p class="acc-config">Unit 2 &bull; 2 Single Beds + 1 Double Bed</p>
+          <p class="acc-desc">A spacious room with two single beds and one double bed, built-in cupboards, small veranda, and a makeup table with mirror. Perfect for a small family or group of friends.</p>
+          <span class="acc-price">From R600 / person / night</span>
+        </div>
+      </div>
+      <!-- Nokeng -->
+      <div class="acc-card reveal reveal-delay-3" onclick="openRoomModal('nokeng')">
+        <div class="acc-img-wrap"><img src="images/room-mokgadi-new.jpg" alt="Nokeng room with double bed and African art" class="acc-img" loading="lazy"></div>
+        <div class="acc-body">
+          <h3 class="acc-name">Nokeng @ Naledi-Africa</h3>
+          <p class="acc-config">Unit 3 &bull; 1 Large Double Bed</p>
+          <p class="acc-desc">A romantic room with a large double bed, built-in cupboards, makeup table with mirror, and private veranda. Ideal for couples seeking a peaceful getaway.</p>
+          <span class="acc-price">From R600 / person / night</span>
+        </div>
+      </div>
+      <!-- Nkanyezi -->
+      <div class="acc-card reveal reveal-delay-4" onclick="openRoomModal('nkanyezi')">
+        <div class="acc-img-wrap"><img src="images/room-nkanyezi.jpg" alt="Nkanyezi room" class="acc-img" loading="lazy"></div>
+        <div class="acc-body">
+          <h3 class="acc-name">Nkanyezi @ Naledi-Africa</h3>
+          <p class="acc-config">Unit 4 &bull; 2 Single Beds + 1 Double Bed</p>
+          <p class="acc-desc">Two single beds and a big double bed in the centre, built-in cupboards, makeup table with mirror, and the same charming veranda with mountain and river views.</p>
+          <span class="acc-price">From R600 / person / night</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- House Features -->
+    <div class="mt-12 reveal">
+      <div style="background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <h3 class="font-h2 text-white mb-6 text-center">The Farmhouse</h3>
+        <div class="grid-2" style="gap:24px">
+          <div>
+            <div class="flex items-start gap-3 mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">Kitchenette</strong> &mdash; Fridge, gas stove, basin, and microwave for self-catering.</p>
+            </div>
+            <div class="flex items-start gap-3 mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><path d="M4 12h16M4 12v6a2 2 0 002 2h12a2 2 0 002-2v-6"/><path d="M6 12V8a2 2 0 012-2h8a2 2 0 012 2v4"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">2 Shared Bathrooms</strong> &mdash; Identical bathrooms, each with bath and shower.</p>
+            </div>
+            <div class="flex items-start gap-3 mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><path d="M3 21h18M5 21V7l8-4 8 4v14"/><path d="M9 21v-6h6v6"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">4 Private Verandas</strong> &mdash; Every room opens onto its own veranda with river and mountain views.</p>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-start gap-3 mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">Off-Grid Living</strong> &mdash; Full solar power and borehole water. Fully self-sustainable.</p>
+            </div>
+            <div class="flex items-start gap-3 mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><path d="M12 2l2.4 7.2h7.6l-6 4.8 2.4 7.2-6-4.8-6 4.8 2.4-7.2-6-4.8h7.6z"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">African Art Throughout</strong> &mdash; Traditional African-inspired artwork in every room.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:3px"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+              <p class="font-body-small text-white-70"><strong style="color:var(--white)">Sleeps up to 12</strong> &mdash; 9 beds across 4 rooms, perfect for groups and families.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Outdoor Features -->
+    <div class="mt-8 reveal">
+      <div style="background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <h3 class="font-h2 text-white mb-6 text-center">Outdoor Living</h3>
+        <div class="grid-2" style="gap:16px">
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 6v6l4 2"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Outdoor Braai Area</strong> &mdash; Traditional wood-fire braai for authentic South African evenings.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Boma Area</strong> &mdash; Traditional open-air fire pit for storytelling under the stars.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Gazebo &amp; Patio Seating</strong> &mdash; Covered outdoor lounge area with comfortable seating.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">8-Seater Outdoor Table</strong> &mdash; Large dining table for group meals al fresco.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M8.5 14.5A2.5 2.5 0 0011 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 11-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 002.5 2.5z"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Gas Braai</strong> &mdash; Convenient gas braai available for quick and easy cooking.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Events & Shoots -->
+    <div class="mt-8 reveal">
+      <div style="background:linear-gradient(135deg,rgba(122,139,110,.15),rgba(184,152,106,.1));border:1px solid var(--sage-30);border-radius:16px;padding:32px">
+        <h3 class="font-h2 text-white mb-3 text-center">Events, Shoots &amp; Retreats</h3>
+        <p class="font-body-small text-white-60 text-center mb-8 max-w-lg mx-auto">Naledi-Africa is available for events, music video shoots, camping, teambuilding, weddings, markets, ceremonies, yoga retreats, and spiritual or religious retreats. Break away from the city and reconnect with nature.</p>
+        <div class="grid-2" style="gap:16px">
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Music Video Shoots</strong> &mdash; Stunning natural African backdrop for productions.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Teambuilding</strong> &mdash; Corporate groups welcome. Bond in the bush.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Weddings &amp; Ceremonies</strong> &mdash; Event planners welcome to create magical occasions.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Yoga &amp; Wellness Retreats</strong> &mdash; Peaceful setting for mindfulness and movement.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Spiritual &amp; Religious Retreats</strong> &mdash; Sacred ground for reflection and ceremony.</p></div>
+          <div class="flex items-start gap-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4M7 3v14M17 3v14"/></svg><p class="font-body-small text-white-70"><strong style="color:var(--white)">Markets &amp; Festivals</strong> &mdash; Open space for pop-up markets and community gatherings.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Credo Mutwa Village -->
+    <div class="mt-8 reveal">
+      <div style="background:rgba(184,152,106,.08);border:1px solid rgba(184,152,106,.2);border-radius:16px;padding:32px">
+        <h3 class="font-h2 text-white mb-3 text-center">Credo Mutwa Cultural Village</h3>
+        <p class="font-body-small text-white-60 text-center mb-8 max-w-lg mx-auto">The traditional village built by Vusamazulu Credo Mutwa with his own hands. Three unique structures available for ceremony and cultural experiences upon request.</p>
+        <div class="grid-3" style="gap:16px">
+          <div class="text-center p-4">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="1.5" style="margin:0 auto 12px"><path d="M3 21h18M5 21V7l8-4 8 4v14"/><path d="M9 21v-6h6v6"/></svg>
+            <h4 class="font-h3 text-white mb-2">Ndebele Meeting Hut</h4>
+            <p class="font-body-small text-white-60">A traditional gathering space adorned with iconic Ndebele geometric patterns.</p>
+          </div>
+          <div class="text-center p-4">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="1.5" style="margin:0 auto 12px"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <h4 class="font-h3 text-white mb-2">African Sweat Lodge</h4>
+            <p class="font-body-small text-white-60">An authentic purification and healing lodge built in the traditional style.</p>
+          </div>
+          <div class="text-center p-4">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="1.5" style="margin:0 auto 12px"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7L12 2z"/><path d="M12 22V12"/><path d="M12 12L20.66 7"/><path d="M12 12L3.34 7"/></svg>
+            <h4 class="font-h3 text-white mb-2">Thatched Loft Pyramid</h4>
+            <p class="font-body-small text-white-60">A unique thatched pyramid structure, perfect for meditation and spiritual practice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Horizons + Trails -->
+    <div class="mt-8 reveal">
+      <div style="background:rgba(255,255,255,.03);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <div class="grid-2" style="gap:32px;align-items:center">
+          <div>
+            <h3 class="font-h2 text-white mb-4">Horizons Learning Sanctuary</h3>
+            <p class="font-body-small text-white-60 mb-4">Right opposite Naledi-Africa, Horizons offers boardrooms, large outdoor kitchens, catering, meeting and hosting facilities. We cooperate closely to provide a complete experience for corporate retreats, workshops, and large events.</p>
+            <div class="flex items-start gap-3 mb-3">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span class="font-body-small text-white-60">Catering &amp; event hosting available</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+              <span class="font-body-small text-white-60">Boardrooms and meeting facilities</span>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-h2 text-white mb-4">Walking Trails</h3>
+            <p class="font-body-small text-white-60 mb-4">Explore walking trails connecting three large neighbouring properties, with routes not exceeding 10km in total. Perfect for morning hikes, nature walks, and bird watching. Available upon request.</p>
+            <div class="flex items-start gap-3 mb-3">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span class="font-body-small text-white-60">Scenic trails up to 10km total</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span class="font-body-small text-white-60">Available upon request</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-16 reveal">
+      <p class="font-body text-white-70 mb-6">Book the entire farmhouse from R6,000 / night</p>
+      <a href="https://wa.me/27825316672?text=Good%20Day!%20I'd%20like%20to%20book%20the%20entire%20farmhouse%20at%20Naledi-Africa." target="_blank" class="btn-pill btn-sage">Book Full House
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Room Modal -->
+<div class="room-modal" id="roomModal" onclick="closeRoomModal(event)">
+  <div class="room-modal-content" onclick="event.stopPropagation()">
+    <button class="room-modal-close" onclick="closeRoomModal()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="room-modal-body" id="roomModalBody"></div>
+  </div>
+</div>
+
+
+<!-- Gallery -->
+<section class="bg-black pt-20 pb-10">
+  <div class="content-padding max-w-content" style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:32px">
+    <div>
+      <span class="font-label text-sage block mb-2">GALLERY</span>
+      <h2 class="font-display-l text-white">Experience Naledi-Africa</h2>
+    </div>
+    <span class="font-label text-white-60 hidden" style="font-size:11px">Scroll to explore &rarr;</span>
+  </div>
+  <div class="gallery-strip" id="galleryStrip">
+    <div class="gallery-item" onclick="openLightbox('images/village-mist.jpg')"><img src="images/village-mist.jpg" alt="Naledi-Africa village in morning mist" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/exterior-front.jpg')"><img src="images/exterior-front.jpg" alt="Front exterior with 4 units" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/garden-view.jpg')"><img src="images/garden-view.jpg" alt="Garden with mountain view" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/exterior-patio.jpg')"><img src="images/exterior-patio.jpg" alt="Exterior patio and deck" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/room-nokeng.jpg')"><img src="images/room-nokeng.jpg" alt="Queen room" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/room-nkanyezi.jpg')"><img src="images/room-nkanyezi.jpg" alt="King room" loading="lazy"></div>
+    <div class="gallery-item" onclick="openLightbox('images/bathroom.jpg')"><img src="images/bathroom.jpg" alt="Bathroom" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- Credo Heritage -->
+<section class="bg-black overflow-hidden" id="heritage">
+  <div class="credo-hero">
+    <img src="images/credo-mutwa-real.jpg" alt="Vusamazulu Credo Mutwa in front of his traditional Ndebele hut at the cultural village" loading="lazy">
+    <div class="credo-hero-content max-w-content mx-auto">
+      <span class="font-label text-earth block mb-3">IN MEMORY OF</span>
+      <h2 class="font-display-l text-white" style="max-width:700px">Vusamazulu Credo Mutwa</h2>
+      <p class="font-display-m text-white-60 mt-2 italic" style="font-size:clamp(20px,3vw,36px)">Guardian of African Wisdom</p>
+      <p class="font-body text-white-60 mt-3">1921 &ndash; 2020 &bull; Zulu Sangoma &bull; Author &bull; Artist &bull; High Sanusi</p>
+    </div>
+  </div>
+
+  <div class="section-padding">
+    <div class="max-w-content content-padding">
+      <div class="grid-2 mb-20" style="gap:48px">
+        <div class="reveal">
+          <blockquote class="credo-quote">&ldquo;I became a man who is no longer human &mdash; I became a living library of the African people.&rdquo;</blockquote>
+          <p class="font-label text-earth mt-6">&mdash; Vusamazulu Credo Mutwa</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="font-body text-white-70">
+            Naledi-Africa holds a special place in South African cultural history. The renowned Zulu sangoma, author, artist, and custodian of African oral tradition &mdash; Vusamazulu Credo Mutwa &mdash; lived on this very property for over a decade.
+          </p>
+          <p class="font-body text-white-70 mt-4">
+            During his time here, he built one of only two cultural villages he created with his own hands, leaving behind a deep spiritual imprint on the land that guests still remark upon today.
+          </p>
+          <p class="font-body text-white-70 mt-4">
+            Mutwa's legacy endures not only in the structures he built but in the stories he told, the knowledge he preserved, and the countless lives he touched &mdash; from world leaders to spiritual seekers who traveled across continents to meet him.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-2 mb-20" style="gap:16px">
+        <div class="highlight-card reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l8-4 8 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 9h4"/><path d="M10 13h4"/></svg>
+          <h3>A Decade on This Land</h3>
+          <p>Vusamazulu Credo Mutwa lived on the Naledi-Africa property for over a decade, building one of only two cultural villages he created entirely with his own hands.</p>
+        </div>
+        <div class="highlight-card reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          <h3>Author of African Classics</h3>
+          <p>His seminal works &quot;Indaba, My Children&quot; (1964) and &quot;Africa is My Witness&quot; brought African mythology and oral traditions to the world stage.</p>
+        </div>
+        <div class="highlight-card reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          <h3>Artist &amp; Sculptor</h3>
+          <p>A visionary artist who created traditional dwellings, human and mythological sculptures, bringing African folklore and beliefs to life.</p>
+        </div>
+        <div class="highlight-card reveal reveal-delay-4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 7.2h7.6l-6 4.8 2.4 7.2-6-4.8-6 4.8 2.4-7.2-6-4.8h7.6z"/></svg>
+          <h3>High Sanusi &amp; Healer</h3>
+          <p>Officially proclaimed High Witch Doctor (High Sanusi) in 1963, Mutwa achieved the status of isanusi &mdash; a Zulu diviner carrying ancient healing knowledge.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="border-top:1px solid var(--white-10);padding-top:48px;margin-bottom:48px">
+        <div class="grid-3" style="gap:24px">
+          <div class="award-item">
+            <p class="award-year">1963</p>
+            <p class="award-desc">Proclaimed High Sanusi</p>
+          </div>
+          <div class="award-item">
+            <p class="award-year">2017</p>
+            <p class="award-desc">Lifetime Achievement Award, SA Literary Awards</p>
+          </div>
+          <div class="award-item">
+            <p class="award-year">2018</p>
+            <p class="award-desc">USIBA Award for Indigenous Wisdom</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h3 class="font-h1 text-white text-center mb-10">His Literary Legacy</h3>
+        <div class="grid-2" style="gap:16px">
+          <div class="book-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px">
+              <h4 style="font-size:18px;font-weight:500;color:var(--white)">Indaba, My Children</h4>
+              <span class="font-label text-earth" style="flex-shrink:0">1964</span>
+            </div>
+            <p>A monumental compendium of African myth and folktale. An indispensable resource for anyone interested in African cultural life.</p>
+          </div>
+          <div class="book-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px">
+              <h4 style="font-size:18px;font-weight:500;color:var(--white)">Africa is My Witness</h4>
+              <span class="font-label text-earth" style="flex-shrink:0">1966</span>
+            </div>
+            <p>His powerful testimony of African spirituality, traditions, and the struggle to preserve indigenous knowledge.</p>
+          </div>
+          <div class="book-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px">
+              <h4 style="font-size:18px;font-weight:500;color:var(--white)">Let Not My Country Die</h4>
+              <span class="font-label text-earth" style="flex-shrink:0">1986</span>
+            </div>
+            <p>Written after the burning of his Soweto village, a poignant reflection on cultural preservation amid political turmoil.</p>
+          </div>
+          <div class="book-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px">
+              <h4 style="font-size:18px;font-weight:500;color:var(--white)">The Tree of Life Trilogy</h4>
+              <span class="font-label text-earth" style="flex-shrink:0">2010s</span>
+            </div>
+            <p>His final work &mdash; a graphic novel trilogy exploring African cosmology, creation myths, and the interconnectedness of all life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Famous Visitors -->
+<section class="bg-forest section-padding" id="visitors">
+  <div class="max-w-content content-padding">
+    <div class="text-center mb-16">
+      <span class="font-label text-earth block mb-5 reveal">PILGRIMAGE OF THE GREAT</span>
+      <h2 class="font-display-l text-white reveal reveal-delay-1">They Came to Listen</h2>
+      <p class="font-body text-white-60 max-w-lg mx-auto mt-6 reveal reveal-delay-2">
+        From spiritual leaders to presidents, researchers to broadcasters &mdash; people from all walks of life journeyed to sit at the feet of Credo Mutwa.
+      </p>
+    </div>
+
+    <div class="grid-3 stagger-children" id="visitorsGrid">
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 7.2h7.6l-6 4.8 2.4 7.2-6-4.8-6 4.8 2.4-7.2-6-4.8h7.6z"/></svg>
+        <h3>His Holiness the Dalai Lama</h3>
+        <p class="role">Spiritual Leader of Tibet</p>
+        <p>The Dalai Lama visited Credo Mutwa to exchange wisdom between Tibetan Buddhism and African spirituality, recognizing Mutwa as a fellow guardian of ancient knowledge.</p>
+      </div>
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <h3>President Bill Clinton</h3>
+        <p class="role">42nd U.S. President</p>
+        <p>During his visit to South Africa, President Clinton sought out Credo Mutwa to learn about African traditions and indigenous knowledge systems.</p>
+      </div>
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4M7 3v14M17 3v14"/></svg>
+        <h3>Sir David Attenborough</h3>
+        <p class="role">Natural Historian &amp; Broadcaster</p>
+        <p>The legendary BBC naturalist visited Mutwa to explore the deep connection between African people and the natural world documented in his storytelling.</p>
+      </div>
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.24 12.24a6 6 0 00-8.49-8.49L5 10.5V19h8.5z"/><path d="M16 8L2 22"/><path d="M17.5 15H9"/></svg>
+        <h3>David Icke</h3>
+        <p class="role">Author &amp; Researcher</p>
+        <p>Icke traveled to South Africa to interview Mutwa about his controversial knowledge of ancient beings, cosmic consciousness, and African cosmology.</p>
+      </div>
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <h3>Robert Temple</h3>
+        <p class="role">Author &amp; Historian</p>
+        <p>The renowned historian and author of &quot;The Sirius Mystery&quot; visited Mutwa to explore African astronomical knowledge and its connections to ancient civilizations.</p>
+      </div>
+      <div class="visitor-card reveal-child">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        <h3>Michael Tellinger</h3>
+        <p class="role">Author &amp; Researcher</p>
+        <p>Tellinger documented Mutwa's knowledge of ancient African civilizations and their connection to megalithic structures across Southern Africa.</p>
+      </div>
+    </div>
+
+    <div class="mt-16 text-center reveal">
+      <blockquote class="font-display-m text-white-80 italic max-w-xl mx-auto" style="font-size:clamp(22px,3vw,40px);color:rgba(255,255,255,.8)">
+        &ldquo;A man who truly believed he carried the weight of a thousand generations.&rdquo;
+      </blockquote>
+      <p class="font-label text-white-60 mt-6">Visit Naledi-Africa &mdash; walk where legends walked</p>
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section class="bg-warm-white section-padding" id="booking">
+  <div class="max-w-content content-padding">
+    <span class="font-label text-earth block mb-5 reveal">BOOK YOUR STAY</span>
+    <h2 class="font-display-l text-black reveal reveal-delay-1">Begin your journey</h2>
+
+    <div class="grid-2 booking-grid mt-12" style="gap:40px;align-items:start">
+      <!-- Form -->
+      <div class="booking-card reveal">
+        <div class="form-group">
+          <label class="form-label">Check-in</label>
+          <input type="date" class="form-input" id="checkIn">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Check-out</label>
+          <input type="date" class="form-input" id="checkOut">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Booking Option</label>
+          <select class="form-input appearance-none" id="bookingOption">
+            <option value="person">Per Person &mdash; R600 / night</option>
+            <option value="fullhouse">Full House &mdash; R6,000 / night (up to 12 guests)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Guests</label>
+          <select class="form-input appearance-none" id="guests">
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7 Guests</option>
+            <option value="8">8 Guests</option>
+            <option value="9">9 Guests</option>
+            <option value="10">10 Guests</option>
+            <option value="11">11 Guests</option>
+            <option value="12">12 Guests</option>
+          </select>
+        </div>
+        <div class="form-group" id="pricePreview" style="display:none;padding-top:16px;border-top:1px solid var(--sage-30)">
+          <p class="form-label">Estimated total</p>
+          <p class="font-price text-earth" id="priceValue">R0</p>
+        </div>
+        <a href="#" id="waBookBtn" target="_blank" class="btn-pill btn-whatsapp" style="width:100%;display:flex;justify-content:center;gap:10px;margin-top:8px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Book via WhatsApp
+        </a>
+      </div>
+
+      <!-- Info -->
+      <div class="reveal reveal-delay-1">
+        <div class="info-card mb-6">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <h3 class="font-h2 text-black">Check-in from 14:00</h3>
+          </div>
+          <div class="flex items-center gap-3 mb-5">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <h3 class="font-h2 text-black">Check-out by 10:00</h3>
+          </div>
+          <p class="font-body-small text-black-60 mb-5">This allows our team to maintain the high standards of a premium bush retreat.</p>
+          <div style="border-top:1px solid var(--sage-30);padding-top:16px;display:flex;align-items:flex-start;gap:12px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <p class="font-body-small text-sage">Powered by solar energy &mdash; our off-grid retreat operates sustainably. Every drop counts.</p>
+          </div>
+        </div>
+        <div class="mb-6">
+          <p class="font-label text-black-60 mb-4">Also available on</p>
+          <div class="platform-btns">
+            <a href="#" class="btn-pill btn-sage" style="padding:12px 24px;font-size:13px">Airbnb</a>
+            <a href="#" class="btn-pill btn-sage" style="padding:12px 24px;font-size:13px">LekkeSlaap</a>
+            <a href="#" class="btn-pill btn-sage" style="padding:12px 24px;font-size:13px">Booking.com</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Explore -->
+<section class="bg-warm-white section-padding" id="explore">
+  <div class="max-w-content content-padding">
+    <span class="font-label text-sage block mb-5 reveal">EXPLORE</span>
+    <h2 class="font-display-l text-black reveal reveal-delay-1">Discover the region</h2>
+    <p class="font-body text-black-60 max-w-lg mt-5 reveal reveal-delay-2">
+      Experience the best of the Hartebeespoort region &mdash; from the sacred grounds of Credo Mutwa's village to thrilling adventures in the Magaliesberg mountains.
+    </p>
+
+    <div class="filter-tabs mt-12 reveal">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="culture">Culture</button>
+      <button class="filter-tab" data-filter="adventure">Adventure</button>
+      <button class="filter-tab" data-filter="nature">Nature</button>
+      <button class="filter-tab" data-filter="relaxation">Relaxation</button>
+    </div>
+
+    <div class="grid-3 mt-12" id="attractionsGrid" style="gap:24px">
+      <!-- Credo Village -->
+      <div class="attraction-card" data-category="culture">
+        <div class="attr-img"><img src="images/village-mist.jpg" alt="Naledi-Africa village covered in morning mist with thatched hut" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">01</span>
+          <h3 class="attr-title">Credo Mutwa Cultural Village</h3>
+          <p class="attr-desc">Walk through the very cultural village built by the hands of Vusamazulu Credo Mutwa himself. One of only two such villages he created, right here on the Naledi-Africa property.</p>
+        </div>
+      </div>
+      <!-- Sacred Valley -->
+      <div class="attraction-card" data-category="culture">
+        <div class="attr-img"><img src="images/hero-mountain.jpg" alt="The Sacred Valley" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">02</span>
+          <h3 class="attr-title">The Sacred Valley</h3>
+          <p class="attr-desc">Explore the Hennops River Valley where Credo Mutwa lived and worked for over a decade. Feel the spiritual imprint he left on this ancient land.</p>
+        </div>
+      </div>
+      <!-- Cradle -->
+      <div class="attraction-card" data-category="culture">
+        <div class="attr-img"><img src="images/attraction-cradle-new.jpg" alt="Cradle of Humankind" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">03</span>
+          <h3 class="attr-title">Cradle of Humankind</h3>
+          <p class="attr-desc">Explore this UNESCO World Heritage Site and discover the origins of humanity just a short drive away.</p>
+          <a href="https://www.cradleofhumankind.co.za/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+      <!-- Hartebeespoort Dam -->
+      <div class="attraction-card" data-category="relaxation">
+        <div class="attr-img"><img src="images/attraction-dam-new.jpg" alt="Hartebeespoort Dam" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">04</span>
+          <h3 class="attr-title">Hartebeespoort Dam</h3>
+          <p class="attr-desc">Enjoy watersports, cableway rides, markets, restaurants, and scenic views at one of South Africa's most popular inland destinations.</p>
+          <a href="https://www.harties.com/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+      <!-- Wildlife -->
+      <div class="attraction-card" data-category="nature">
+        <div class="attr-img"><img src="images/attraction-wildlife.jpg" alt="Wildlife watching" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">05</span>
+          <h3 class="attr-title">Wildlife Watching</h3>
+          <p class="attr-desc">Baboons, nyala, birdlife, and small game are frequent visitors. Early mornings are perfect for spotting rare species.</p>
+        </div>
+      </div>
+      <!-- Ballooning -->
+      <div class="attraction-card" data-category="adventure">
+        <div class="attr-img"><img src="images/attraction-balloon.jpg" alt="Hot air ballooning" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">06</span>
+          <h3 class="attr-title">Hot Air Ballooning</h3>
+          <p class="attr-desc">Take in breathtaking sunrise views over the Magaliesberg with unforgettable balloon rides over the valley.</p>
+          <a href="https://www.ballooning.co.za/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+      <!-- Hiking -->
+      <div class="attraction-card" data-category="adventure">
+        <div class="attr-img"><img src="images/attraction-hiking.jpg" alt="Magaliesberg hiking" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">07</span>
+          <h3 class="attr-title">Magaliesberg Hiking</h3>
+          <p class="attr-desc">Enjoy world-class hiking trails across one of the oldest mountain ranges on earth. Trails range from gentle walks to challenging climbs.</p>
+          <a href="https://www.magaliesbergtrail.co.za/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+      <!-- Hennops River -->
+      <div class="attraction-card" data-category="adventure">
+        <div class="attr-img"><img src="images/gallery-1.jpg" alt="Hennops River Trails" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">08</span>
+          <h3 class="attr-title">Hennops River Trails</h3>
+          <p class="attr-desc">Hiking, mountain biking, and zipline adventures along the beautiful Hennops River. Pedal boats and a swing bridge add to the fun.</p>
+          <a href="https://www.hennops.co.za/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+      <!-- Cheetah Centre -->
+      <div class="attraction-card" data-category="nature">
+        <div class="attr-img"><img src="images/attraction-cheetah.jpg" alt="De Wildt Cheetah Centre" loading="lazy"></div>
+        <div class="attr-body">
+          <span class="attr-num">09</span>
+          <h3 class="attr-title">De Wildt Cheetah Centre</h3>
+          <p class="attr-desc">World-renowned cheetah breeding and wildlife conservation centre. See these magnificent cats up close.</p>
+          <a href="https://dewildt.co.za/" target="_blank" class="attr-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <a href="https://wa.me/27825316672?text=Good%20Day!%20I'd%20like%20to%20plan%20my%20adventure%20around%20Naledi-Africa.%20Can%20you%20help?" target="_blank" class="btn-pill btn-earth">Plan your adventure &mdash; get in touch
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-black section-padding testimonial-section relative" id="testimonials">
+  <div class="testimonial-bg" style="background:linear-gradient(135deg,rgba(122,139,110,.08),rgba(184,152,106,.05))"></div>
+  <div class="max-w-content content-padding relative z-10">
+    <div class="text-center mb-12">
+      <span class="font-label text-sage block mb-6 reveal">GUEST EXPERIENCES</span>
+      <h2 class="font-display-m text-white reveal reveal-delay-1 italic">What our guests say</h2>
+    </div>
+
+    <!-- Review Cards -->
+    <div class="grid-3" style="gap:24px">
+      <!-- Shané Fourie -->
+      <div class="reveal" style="background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <div class="flex items-center gap-1 mb-5">
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <blockquote class="font-body italic mb-6" style="line-height:1.7;color:rgba(255,255,255,.85)">
+          &ldquo;Clean, comfortable, and well-managed. The room was quiet, the staff were friendly and professional, and the location made getting around easy. A solid choice for both short and longer stays.&rdquo;
+        </blockquote>
+        <p class="testimonial-author">&mdash; Shan&eacute; Fourie</p>
+      </div>
+
+      <!-- Bianca Watermeyer -->
+      <div class="reveal reveal-delay-1" style="background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <div class="flex items-center gap-1 mb-5">
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" style="opacity:.3" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <blockquote class="font-body italic mb-6" style="line-height:1.7;color:rgba(255,255,255,.85)">
+          &ldquo;A relaxing lodge with a warm, welcoming atmosphere. The setting is peaceful, and the hosts made us feel right at home. Would definitely recommend for a restful getaway.&rdquo;
+        </blockquote>
+        <p class="testimonial-author">&mdash; Bianca Watermeyer</p>
+      </div>
+
+      <!-- Beverly Kavaney -->
+      <div class="reveal reveal-delay-2" style="background:rgba(255,255,255,.05);border:1px solid var(--white-10);border-radius:16px;padding:32px">
+        <div class="flex items-center gap-1 mb-5">
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <blockquote class="font-body italic mb-6" style="line-height:1.7;color:rgba(255,255,255,.85)">
+          &ldquo;We had the most amazing two weeks here, so peaceful, quiet and relaxing. The hosts were very accommodating and helpful with local knowledge of where to go and what to see. The accommodation was very clean and well equipped for self-catering. I would highly recommend them.&rdquo;
+        </blockquote>
+        <p class="testimonial-author">&mdash; Beverly Kavaney</p>
+      </div>
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <p class="font-body text-white-60 mb-6">Create your own story at Naledi-Africa</p>
+      <a href="https://wa.me/27825316672?text=Good%20Day!%20I'd%20like%20to%20book%20a%20stay%20at%20Naledi-Africa." target="_blank" class="btn-pill btn-sage">Book Now
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="bg-warm-white section-padding" id="contact">
+  <div class="max-w-content content-padding">
+    <span class="font-label text-earth block mb-5 reveal">GET IN TOUCH</span>
+    <h2 class="font-display-l text-black reveal reveal-delay-1">We'd love to hear from you</h2>
+
+    <div class="grid-2 contact-grid mt-12" style="gap:40px;align-items:start">
+      <!-- Form -->
+      <div class="contact-card reveal" id="contactFormCard">
+        <form id="contactForm">
+          <div class="form-group">
+            <label class="form-label">Name *</label>
+            <input type="text" name="name" required placeholder="Your name" class="form-input">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Cell Number *</label>
+            <input type="tel" name="cell" required placeholder="+27 __ ___ ____" class="form-input">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" placeholder="your@email.com" class="form-input">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Share a brief summary of your planned visit *</label>
+            <textarea name="message" required rows="4" placeholder="Dates, number of guests, special requests..." class="form-input resize-none"></textarea>
+          </div>
+          <button type="submit" class="btn-pill btn-earth-filled" style="width:100%">Send Message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Info -->
+      <div class="reveal reveal-delay-1">
+        <div class="contact-info-card mb-6">
+          <span class="font-label text-sage block mb-3">Your Host</span>
+          <h3 class="font-h2 text-black mb-6">Julia Allen</h3>
+          <div style="border-top:1px solid var(--sage-30);padding-top:20px" class="space-y-4">
+            <a href="tel:+27825316672" class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span class="font-body">+27 82 531 6672</span>
+            </a>
+            <a href="mailto:nh@wol.co.za" class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span class="font-body">nh@wol.co.za</span>
+            </a>
+            <a href="https://wa.me/27825316672" target="_blank" class="contact-row" style="color:var(--sage)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+              <span class="font-body">WhatsApp Us</span>
+            </a>
+          </div>
+        </div>
+
+        <div style="background:var(--white);border:1px solid var(--sage-30);border-radius:16px;padding:24px;margin-bottom:24px">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <h3 class="font-h3 text-black">Our Location</h3>
+          </div>
+          <p class="font-body-small text-black-60 mb-4">Nestled 20 minutes from Hartebeespoort Dam, with the Hennops River flowing through Naledi-Africa's grounds.</p>
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3591.3!2d27.9874785!3d-25.8263859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e957f5b927df9f1%3A0x70f5e6d6b1897870!2sNaledi-Africa!5e0!3m2!1sen!2sza!4v1700000000000" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <span class="font-label text-black-60">Follow us</span>
+          <a href="https://www.facebook.com/nalediafrica/" target="_blank" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/27825316672" target="_blank" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" style="padding:64px 0">
+  <div class="max-w-content content-padding">
+    <div class="grid-2" style="gap:40px">
+      <div>
+        <img src="images/logo.png" alt="Naledi-Africa" class="footer-logo mb-6">
+        <p class="font-body-small" style="color:rgba(255,255,255,.6);max-width:320px">
+          Roots deeper than the ocean. Naledi-Africa Guest Lodge &mdash; where nature meets heritage in the heart of the Hennops River Valley.
+        </p>
+      </div>
+      <div>
+        <h3 class="font-h3 text-white mb-5">Your Host</h3>
+        <p class="font-body text-white mb-4">Julia Allen</p>
+        <div class="space-y-3">
+          <a href="tel:+27825316672" class="flex items-center gap-3" style="color:rgba(255,255,255,.6);font-size:14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>+27 82 531 6672</a>
+          <a href="mailto:nh@wol.co.za" class="flex items-center gap-3" style="color:rgba(255,255,255,.6);font-size:14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>nh@wol.co.za</a>
+          <div class="flex items-start gap-3" style="color:rgba(255,255,255,.6);font-size:14px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Hennops River Valley, near Hartebeespoort Dam, Gauteng</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="flex flex-wrap justify-center gap-6 mb-8">
+      <a href="#" class="footer-link">Home</a>
+      <a href="#about" class="footer-link">Our Story</a>
+      <a href="#accommodations" class="footer-link">Accommodations</a>
+      <a href="#heritage" class="footer-link">Heritage</a>
+      <a href="#booking" class="footer-link">Booking</a>
+      <a href="#explore" class="footer-link">Explore</a>
+      <a href="#contact" class="footer-link">Contact</a>
+    </div>
+
+    <div class="footer-divider" style="margin:24px 0"></div>
+
+    <div class="flex-between" style="flex-wrap:wrap;gap:16px">
+      <p class="footer-bottom">&copy; 2026 Naledi-Africa Guest Lodge. All rights reserved.</p>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/27825316672" target="_blank" class="footer-social">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/nalediafrica/" target="_blank" class="footer-social">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/27825316672?text=Good%20Day!%20I%20saw%20the%20website%20and%20would%20love%20to%20reach%20out." target="_blank" class="wa-fab" aria-label="Contact us on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <img src="" alt="" id="lightboxImg" onclick="event.stopPropagation()">
+</div>
+
+<script>
+// ===== MOBILE MENU =====
+const menuBtn = document.getElementById('menuBtn');
+const menuClose = document.getElementById('menuClose');
+const mobileMenu = document.getElementById('mobileMenu');
+const mobileLinks = document.querySelectorAll('.mobile-link');
+
+menuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+menuClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+// ===== NAVIGATION SCROLL =====
+const navbar = document.getElementById('navbar');
+const navLogo = navbar.querySelector('.nav-logo');
+let heroH = document.getElementById('hero').offsetHeight;
+
+function updateNav() {
+  const scrollY = window.scrollY;
+  if (scrollY > 100) {
+    navbar.classList.add('scrolled');
+    navLogo.style.filter = 'brightness(0)';
+  } else {
+    navbar.classList.remove('scrolled');
+    navLogo.style.filter = 'brightness(0) invert(1)';
+  }
+  // Show/hide scroll indicator
+  const si = document.getElementById('scrollInd');
+  if (si) {
+    if (scrollY > 50) si.classList.remove('show');
+    else si.classList.add('show');
+  }
+}
+window.addEventListener('scroll', updateNav, { passive: true });
+window.addEventListener('resize', () => { heroH = document.getElementById('hero').offsetHeight; });
+setTimeout(() => { document.getElementById('scrollInd')?.classList.add('show'); }, 2200);
+updateNav();
+
+// ===== SMOOTH SCROLL =====
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href === '#') return;
+    e.preventDefault();
+    const target = document.querySelector(href);
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+// ===== INTERSECTION OBSERVER - REVEAL ANIMATIONS =====
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal, .stagger-children').forEach(el => revealObserver.observe(el));
+
+// ===== COUNTER ANIMATION =====
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const target = parseInt(el.dataset.count);
+      const suffix = el.dataset.suffix || '';
+      let current = 0;
+      const increment = target / 40;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          el.textContent = target + suffix;
+          clearInterval(timer);
+        } else {
+          el.textContent = Math.floor(current) + suffix;
+        }
+      }, 30);
+      counterObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.stat-number').forEach(el => counterObserver.observe(el));
+
+// ===== LIGHTBOX =====
+function openLightbox(src) {
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lightboxImg');
+  img.src = src;
+  lb.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// ===== EXPLORE FILTER =====
+const filterTabs = document.querySelectorAll('.filter-tab');
+const attractionCards = document.querySelectorAll('.attraction-card');
+
+filterTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    const filter = tab.dataset.filter;
+    filterTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+
+    attractionCards.forEach(card => {
+      if (filter === 'all' || card.dataset.category === filter) {
+        card.style.display = '';
+        setTimeout(() => {
+          card.style.opacity = '1';
+          card.style.transform = 'scale(1)';
+        }, 10);
+      } else {
+        card.style.opacity = '0';
+        card.style.transform = 'scale(0.95)';
+        setTimeout(() => { card.style.display = 'none'; }, 300);
+      }
+    });
+  });
+});
+
+// ===== BOOKING PRICE CALCULATOR =====
+function updatePrice() {
+  const checkIn = document.getElementById('checkIn').value;
+  const checkOut = document.getElementById('checkOut').value;
+  const option = document.getElementById('bookingOption').value;
+  const guests = parseInt(document.getElementById('guests').value);
+  const preview = document.getElementById('pricePreview');
+  const value = document.getElementById('priceValue');
+
+  if (checkIn && checkOut) {
+    const start = new Date(checkIn);
+    const end = new Date(checkOut);
+    const nights = Math.max(0, Math.ceil((end - start) / (1000 * 60 * 60 * 24)));
+    if (nights > 0) {
+      const total = option === 'fullhouse' ? nights * 6000 : nights * guests * 600;
+      value.textContent = 'R' + total.toLocaleString();
+      preview.style.display = 'block';
+
+      // Update WhatsApp link
+      const msg = `Good Day! I'd like to book ${option === 'fullhouse' ? 'the full house' : guests + ' guest' + (guests > 1 ? 's' : '')} from ${checkIn} to ${checkOut} at Naledi-Africa. Please confirm availability.`;
+      document.getElementById('waBookBtn').href = 'https://wa.me/27825316672?text=' + encodeURIComponent(msg);
+      return;
+    }
+  }
+  preview.style.display = 'none';
+  document.getElementById('waBookBtn').href = 'https://wa.me/27825316672?text=' + encodeURIComponent("Good Day! I'd like to book a stay at Naledi-Africa.");
+}
+
+['checkIn', 'checkOut', 'bookingOption', 'guests'].forEach(id => {
+  document.getElementById(id)?.addEventListener('change', updatePrice);
+});
+updatePrice();
+
+// ===== CONTACT FORM =====
+document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const card = document.getElementById('contactFormCard');
+  card.innerHTML = `
+    <div style="text-align:center;padding:48px 24px">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--sage)" stroke-width="1.5" style="margin:0 auto 24px"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <h3 class="font-h2 text-black" style="margin-bottom:12px">Thank you!</h3>
+      <p class="font-body text-black-60">We'll be in touch soon to help plan your perfect stay.</p>
+    </div>
+  `;
+});
+
+// ===== GALLERY DRAG SCROLL =====
+const galleryStrip = document.getElementById('galleryStrip');
+if (galleryStrip) {
+  let isDown = false;
+  let startX;
+  let scrollLeft;
+
+  galleryStrip.addEventListener('mousedown', (e) => {
+    isDown = true;
+    galleryStrip.style.cursor = 'grabbing';
+    startX = e.pageX - galleryStrip.offsetLeft;
+    scrollLeft = galleryStrip.scrollLeft;
+  });
+  galleryStrip.addEventListener('mouseleave', () => {
+    isDown = false;
+    galleryStrip.style.cursor = 'grab';
+  });
+  galleryStrip.addEventListener('mouseup', () => {
+    isDown = false;
+    galleryStrip.style.cursor = 'grab';
+  });
+  galleryStrip.addEventListener('mousemove', (e) => {
+    if (!isDown) return;
+    e.preventDefault();
+    const x = e.pageX - galleryStrip.offsetLeft;
+    const walk = (x - startX) * 2;
+    galleryStrip.scrollLeft = scrollLeft - walk;
+  });
+
+  // Touch support
+  let touchStartX = 0;
+  let touchScrollLeft = 0;
+  galleryStrip.addEventListener('touchstart', (e) => {
+    touchStartX = e.touches[0].pageX;
+    touchScrollLeft = galleryStrip.scrollLeft;
+  }, { passive: true });
+  galleryStrip.addEventListener('touchmove', (e) => {
+    const x = e.touches[0].pageX;
+    const walk = (touchStartX - x) * 1.5;
+    galleryStrip.scrollLeft = touchScrollLeft + walk;
+  }, { passive: true });
+
+  galleryStrip.style.cursor = 'grab';
+}
+
+// ===== ROOM MODAL =====
+const roomData = {
+  meetsing: {
+    title: 'Meetsing @ Naledi-Africa',
+    config: 'Unit 1 &bull; 2 Single Beds',
+    image: 'images/room-meetsing.jpg',
+    description: 'Meetsing is a charming room featuring two single beds with built-in cupboards. The room opens through large glass doors onto a small private veranda equipped with a wooden bench and table &mdash; almost like cafeteria-style seating &mdash; perfect for morning coffee while soaking in the views. Inside, a makeup table with mirror adds a thoughtful touch.',
+    features: ['2 Single beds', 'Built-in cupboards', 'Large glass window &amp; door', 'River &amp; mountain views', 'Private veranda with wooden bench &amp; table', 'Makeup table with mirror', 'Traditional African art'],
+    note: 'All rooms share 2 identical bathrooms with bath and shower. No en-suite.'
+  },
+  mokgadi: {
+    title: 'Mokgadi @ Naledi-Africa',
+    config: 'Unit 2 &bull; 2 Single Beds + 1 Double Bed',
+    image: 'images/bathroom.jpg',
+    description: 'Mokgadi is a spacious room with exposed wooden ceiling beams, traditional African masks and artwork adorning the walls, and large glass sliding doors that open onto a private veranda overlooking the river and mountains. The room features two single beds plus one double bed, built-in cupboards, and a makeup table with mirror. The warm, earthy tones and authentic decor create a truly African atmosphere.',
+    features: ['2 Single beds + 1 Double bed', 'Built-in cupboards', 'Large glass window &amp; door', 'River &amp; mountain views', 'Private veranda with wooden bench &amp; table', 'Makeup table with mirror', 'Traditional African art'],
+    note: 'All rooms share 2 identical bathrooms with bath and shower. No en-suite.'
+  },
+  nokeng: {
+    title: 'Nokeng @ Naledi-Africa',
+    config: 'Unit 3 &bull; 1 Large Double Bed',
+    image: 'images/room-mokgadi-new.jpg',
+    description: 'Nokeng is the romantic retreat. A large double bed takes centre stage, flanked by built-in cupboards and a makeup table with mirror. The private veranda offers an intimate setting for couples to enjoy the river and mountain views. This room is perfect for anniversaries, honeymoons, or simply reconnecting in nature.',
+    features: ['1 Large double bed', 'Built-in cupboards', 'Large glass window &amp; door', 'River &amp; mountain views', 'Private veranda with wooden bench &amp; table', 'Makeup table with mirror', 'Traditional African art'],
+    note: 'All rooms share 2 identical bathrooms with bath and shower. No en-suite.'
+  },
+  nkanyezi: {
+    title: 'Nkanyezi @ Naledi-Africa',
+    config: 'Unit 4 &bull; 2 Single Beds + 1 Double Bed',
+    image: 'images/room-nkanyezi.jpg',
+    description: 'Nkanyezi is our grandest unit, featuring two single beds alongside a big double bed in the centre. Built-in cupboards, a makeup table with mirror, and the same beloved veranda with mountain and river views make this room a favourite for larger families or groups who want to stay together.',
+    features: ['2 Single beds + 1 Double bed', 'Built-in cupboards', 'Large glass window &amp; door', 'River &amp; mountain views', 'Private veranda with wooden bench &amp; table', 'Makeup table with mirror', 'Traditional African art'],
+    note: 'All rooms share 2 identical bathrooms with bath and shower. No en-suite.'
+  }
+};
+
+function openRoomModal(roomId) {
+  const room = roomData[roomId];
+  if (!room) return;
+  const modal = document.getElementById('roomModal');
+  const body = document.getElementById('roomModalBody');
+
+  body.innerHTML = `
+    <img src="${room.image}" alt="${room.title}" class="room-modal-img">
+    <div style="padding:32px">
+      <h3>${room.title}</h3>
+      <p class="config">${room.config}</p>
+      <p>${room.description}</p>
+      <p style="color:var(--sage);font-size:14px;margin-bottom:20px"><em>${room.note}</em></p>
+      <p style="font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--earth);margin-bottom:12px">Room Features</p>
+      <ul style="margin:0 0 24px;padding-left:20px">
+        ${room.features.map(f => `<li style="font-size:14px;color:rgba(255,255,255,.6);margin-bottom:8px">${f}</li>`).join('')}
+      </ul>
+      <p class="price">From R600 / person / night</p>
+      <a href="https://wa.me/27825316672?text=${encodeURIComponent('Good Day! I\'d like to book ' + room.title + ' at Naledi-Africa. Please let me know about availability.')}" target="_blank" class="btn-pill btn-whatsapp" style="display:inline-flex;gap:8px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book This Room
+      </a>
+    </div>
+  `;
+
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeRoomModal(e) {
+  if (e && e.target !== e.currentTarget && e.target.closest('.room-modal-close') === null) return;
+  document.getElementById('roomModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+</script>
+</body>
+</html>
